@@ -8,7 +8,7 @@ no `taniamelo-advocacia-frontend`.
 ## Como o conteúdo chega ao ar
 
 ```
-WordPress (cms.…)  ──aviso ao salvar──▶  GitHub Actions  ──SFTP──▶  Hostinger
+WordPress (cms.…)  ──aviso ao salvar──▶  GitHub Actions  ──FTPS──▶  Hostinger
  a advogada escreve                       baixa os guias           site estático
                                           confere as regras
                                           gera e audita o site
@@ -42,29 +42,32 @@ Em *Settings → Secrets and variables → Actions*, ou pelo `gh`:
 | Nome | Tipo | Valor |
 | --- | --- | --- |
 | `CMS_API_URL` | variável | `https://cms.taniameloadvogada.com.br/wp-json/wp/v2` |
-| `HOSTINGER_HOST` | variável | servidor SFTP, do hPanel (*Arquivos → Contas FTP* ou *SSH*) |
-| `HOSTINGER_KNOWN_HOSTS` | variável | a chave pública do servidor (comando abaixo) |
-| `HOSTINGER_USER` | **segredo** | usuário SFTP |
-| `HOSTINGER_PASSWORD` | **segredo** | senha SFTP |
-| `HOSTINGER_PORT` | variável, opcional | padrão `65002` |
+| `HOSTINGER_HOST` | variável | servidor FTP, do hPanel (*Arquivos → Contas FTP*): `45.132.157.117` |
+| `HOSTINGER_USER` | **segredo** | usuário FTP (`u535167970`) |
+| `HOSTINGER_PASSWORD` | **segredo** | senha FTP (o hPanel não a mostra: redefina-a em *Contas FTP*) |
+| `HOSTINGER_PORT` | variável, opcional | padrão `21` |
 | `HOSTINGER_DIR` | variável, opcional | padrão `public_html` |
 | `BLOG_VIEWS_URL` | variável, opcional | `https://cms.taniameloadvogada.com.br/wp-json/blog/v1/leituras`; sem ela a página do guia não conta leituras e o "Mais lidos" fica vazio |
 
 ```sh
 gh variable set CMS_API_URL --body "https://cms.taniameloadvogada.com.br/wp-json/wp/v2"
-gh variable set HOSTINGER_HOST --body "<servidor>"
-ssh-keyscan -p 65002 <servidor> | gh variable set HOSTINGER_KNOWN_HOSTS
+gh variable set HOSTINGER_HOST --body "45.132.157.117"
 gh secret set HOSTINGER_USER
 gh secret set HOSTINGER_PASSWORD
 ```
 
 Sem `CMS_API_URL` o workflow falha de propósito: o build usaria a última cópia
-versionada dos guias e publicaria conteúdo velho sem avisar. Sem
-`HOSTINGER_KNOWN_HOSTS`, o `lftp` recusa conectar (`Host key verification
-failed`) em vez de confiar em quem estiver no caminho.
+versionada dos guias e publicaria conteúdo velho sem avisar.
 
-**Pressupõe que o plano da Hostinger tenha SSH/SFTP** (a porta aparece no
-hPanel). Se não tiver, o envio precisa ser trocado por FTPS.
+**O envio é FTP com TLS, não SFTP**: o plano *Single Web Hosting* não tem
+SSH, então não existe SFTP nem `known_hosts` (a porta 65002 não serve aqui). O
+`lftp` roda com `ftp:ssl-force`: se o servidor não oferecer TLS, ele recusa
+conectar em vez de mandar a senha aberta. Ele confere a **cadeia** do certificado
+(Let's Encrypt), mas **não o nome do host**: o servidor é um IP e o certificado é
+de `*.hstgr.io`, então o nome nunca bateria. Quem se colocasse no caminho com
+qualquer certificado válido de outro domínio poderia ler a senha; se isso
+importar, use uma conta FTP só para o site, limitada a `public_html`, e troque a
+senha de tempos em tempos. Um plano com SSH resolve de vez (volta ao SFTP).
 
 ## O primeiro envio
 
@@ -73,11 +76,13 @@ confiar nele:
 
 1. Em *Actions → Publicar site → Run workflow*, marque **dry_run**. O log lista
    cada arquivo que subiria e cada um que seria removido, sem alterar nada.
-2. Confira a lista. Se o WordPress está em `public_html/cms`, nenhuma linha dele
-   pode aparecer como removida — o `--exclude-glob cms/` o protege. Se a pasta
-   do subdomínio tiver outro nome, ajuste essa linha do workflow **antes** do
-   envio de verdade. Uma pasta do WordPress fora de `public_html` é o mais
-   seguro: com ela, o site nem a vê.
+2. Confira a lista. O WordPress mora em `public_html/cms`
+   (`/home/u535167970/domains/taniameloadvogada.com.br/public_html/cms`): nenhuma
+   linha dele pode aparecer como removida — o `--exclude-glob cms/` o protege.
+   Qualquer outra coisa que esteja em `public_html` e não faça parte do site
+   (o `default.php` da Hostinger, por exemplo) **aparece como removida**: salve-a
+   antes, se importar. Se o caminho FTP não começar em `public_html`, ajuste a
+   variável `HOSTINGER_DIR`.
 3. Rode de novo, sem `dry_run`, e confira o site no ar (abaixo).
 
 O envio leva `.htaccess`, `.well-known/` e `mcp.php`: acaba o upload manual do

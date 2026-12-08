@@ -71,25 +71,31 @@ jobs:
       - name: Enviar para a Hostinger
         if: github.event_name != 'pull_request'
         env:
-          SFTP_HOST: ${{ vars.HOSTINGER_HOST }}
-          SFTP_USER: ${{ secrets.HOSTINGER_USER }}
-          SFTP_PASSWORD: ${{ secrets.HOSTINGER_PASSWORD }}
-          SFTP_PORT: ${{ vars.HOSTINGER_PORT || '65002' }}
+          FTP_HOST: ${{ vars.HOSTINGER_HOST }}
+          FTP_USER: ${{ secrets.HOSTINGER_USER }}
+          FTP_PASSWORD: ${{ secrets.HOSTINGER_PASSWORD }}
+          FTP_PORT: ${{ vars.HOSTINGER_PORT || '21' }}
           REMOTE_DIR: ${{ vars.HOSTINGER_DIR || 'public_html' }}
-          KNOWN_HOSTS: ${{ vars.HOSTINGER_KNOWN_HOSTS }}
           DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
         run: |
           set -euo pipefail
           sudo apt-get install -y lftp
-          # A chave do servidor vem de uma variável: sem ela o lftp recusa
-          # conectar, em vez de confiar em quem estiver no caminho.
-          mkdir -p ~/.ssh
-          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
           unzip -q out/tania-melo-site.zip -d site
           # `--delete` apaga do servidor o que não está no pacote: com o pacote
           # vazio, apagaria o site todo.
           test -s site/index.html && test -s site/blog.html
-          # `cms/` é o WordPress (subdomínio): o `--delete` não pode tocar nele.
-          # Ajuste ao nome da pasta do subdomínio na Hostinger.
-          lftp -u "$SFTP_USER,$SFTP_PASSWORD" -p "$SFTP_PORT" "sftp://$SFTP_HOST" \
-            -e "mirror --reverse --delete --verbose $DRY_RUN --exclude-glob cms/ site/ $REMOTE_DIR/; quit"
+          # O plano da Hostinger não tem SSH/SFTP: o envio é FTP com TLS.
+          # - `ssl-force`: sem TLS o lftp não conecta, em vez de mandar a senha aberta.
+          # - `verify-certificate`: confere a cadeia (Let's Encrypt). O nome do host
+          #   não é conferido: o servidor é um IP e o certificado é de `*.hstgr.io`.
+          # - `list-options -a`: lista os arquivos ocultos (`.htaccess`, `.well-known`).
+          # `cms/` é o WordPress (public_html/cms): o `--delete` não pode tocar nele.
+          lftp -u "$FTP_USER,$FTP_PASSWORD" -p "$FTP_PORT" "ftp://$FTP_HOST" -e "
+            set ftp:ssl-force yes
+            set ftp:ssl-protect-data yes
+            set ssl:verify-certificate yes
+            set ssl:check-hostname no
+            set ftp:list-options -a
+            set net:max-retries 3
+            mirror --reverse --delete --verbose $DRY_RUN --exclude-glob cms/ site/ $REMOTE_DIR/
+            quit"

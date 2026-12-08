@@ -361,7 +361,7 @@ O envio mora neste repositório; o aviso do WordPress, no repositório do CMS.
    write"). Rascunho, clone, página e leitura contada não disparam.
 2. **Workflow:** `.github/workflows/publicar-site.yml`. Baixa os guias do
    WordPress, roda lint, typecheck e testes (as regras do blog valem sobre o
-   que acabou de ser baixado), gera o pacote, audita e envia por SFTP. Roda ao
+   que acabou de ser baixado), gera o pacote, audita e envia por FTP com TLS. Roda ao
    publicar no WordPress, a cada `push` na `main`, uma vez por dia e sob
    demanda ("Run workflow", com a opção de só simular); em *pull request*,
    roda tudo menos o envio.
@@ -369,11 +369,13 @@ O envio mora neste repositório; o aviso do WordPress, no repositório do CMS.
 
 Decisões que mudaram em relação ao rascunho original:
 
-- Os valores que não são sigilosos (`CMS_API_URL`, o servidor, a pasta, a chave
-  do servidor) ficam em *variáveis*, não em segredos: o log os mostra, e o
+- Os valores que não são sigilosos (`CMS_API_URL`, o servidor, a pasta) ficam em *variáveis*, não em segredos: o log os mostra, e o
   endereço mascarado dificultava achar o erro. Segredo é só usuário e senha.
-- A chave do servidor SFTP vem de uma variável (`HOSTINGER_KNOWN_HOSTS`): sem
-  ela o `lftp` recusa conectar, em vez de confiar em quem estiver no caminho.
+- O plano da Hostinger (Single Web Hosting) **não tem SSH/SFTP**: o envio é FTP
+  na porta 21, com TLS obrigatório (`ftp:ssl-force`) e a cadeia do certificado
+  conferida. O nome do host não é conferido (servidor é IP; certificado,
+  `*.hstgr.io`); o README explica o risco. Testado contra um `vsftpd` com TLS:
+  o `dry-run` não altera nada, `cms/` fica intacto e o órfão é removido.
 - O envio recusa um pacote vazio antes do `--delete`, e a execução manual
   tem a opção de simular (`--dry-run`).
 - Rodar todo dia, sem ninguém publicar, é o que faz o selo "Novo" vencer e o
@@ -498,7 +500,7 @@ conteúdo que muda por visitante (comentários, área logada).
   comporta o subdomínio do CMS. O Sanity fica como alternativa registrada.
 - [ ] Quem publica: só a advogada (Editora) ou também a equipe?
 - [ ] Usar IA para rascunhos (MCP) já na primeira versão?
-- [ ] O plano da Hostinger tem SSH/SFTP? (Se não, o envio usa FTP.)
+- [x] O plano da Hostinger tem SSH/SFTP? Não: o envio usa FTP com TLS (porta 21).
 - [ ] Mostrar a advogada como autora dos guias, com o número da OAB?
 - [ ] O rodapé do guia diz "As regras foram conferidas na data da última
   atualização", mas a data agora muda a cada salvamento. Reescrever a frase ou
