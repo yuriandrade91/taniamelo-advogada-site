@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "br.com.taniameloadvogada/site",
+  "version": "1.0.0",
+  "title": "Tânia Melo Advocacia Previdenciária",
+  "description": "Informações públicas do escritório: serviços previdenciários, dúvidas frequentes e contato.",
+  "websiteUrl": "https://taniameloadvogada.com.br/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://taniameloadvogada.com.br/mcp.php",
+      "supportedProtocolVersions": ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"]
+    }
+  ],
+  "capabilities": {
+    "tools": { "listChanged": false },
+    "resources": { "subscribe": false, "listChanged": false }
+  },
+  "authentication": { "required": false, "schemes": [] }
+}

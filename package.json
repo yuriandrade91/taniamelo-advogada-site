@@ -1,0 +1,46 @@
+{
+  "name": "taniamelo-advogada-site",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.34.6",
+  "scripts": {
+    "dev": "dotenv -e env/local.env -- next dev --turbopack --port 3001",
+    "build": "next build",
+    "build:site-zip": "pnpm build && node scripts/package-site.mjs",
+    "audit:site": "node scripts/audit-site.mjs",
+    "cms:pull": "dotenv -e env/cms.local.env -- tsx scripts/cms-pull.ts",
+    "cms:watch": "dotenv -e env/cms.local.env -- tsx scripts/cms-pull.ts --watch",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@heroui/react": "3.2.2",
+    "@heroui/styles": "3.2.2",
+    "animate.css": "^4.1.1",
+    "next": "16.4.6",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.8",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "dotenv-cli": "^11.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.12",
+    "jsdom": "^26.1.0",
+    "postcss": "^8.5.4",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5",
+    "vitest": "^4.1.11"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://taniameloadvogada.com.br/mcp.php",
+      "service-desc": [
+        {
+          "href": "https://taniameloadvogada.com.br/.well-known/mcp/server-card.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://taniameloadvogada.com.br/.well-known/agent-skills/informacoes-publicas/SKILL.md",
+          "type": "text/markdown"
+        },
+        {
+          "href": "https://taniameloadvogada.com.br/llms.txt",
+          "type": "text/plain"
+        }
+      ]
+    }
+  ]
+}

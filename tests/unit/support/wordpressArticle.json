@@ -1,0 +1,151 @@
+{
+  "slug": "auxilio-acidente",
+  "category": "Incapacidade e acidente",
+  "title": "Auxílio-acidente: quem tem direito, valor de 50% e como pedir",
+  "seoTitle": "Auxílio-acidente: quem tem direito e valor",
+  "summary": "Ficou com sequela de acidente que reduz sua capacidade de trabalho? Veja quem tem direito ao auxílio-acidente, o valor, quando começa e como pedir ao INSS.",
+  "keywords": [
+    "auxílio-acidente",
+    "sequela de acidente",
+    "50% do salário de benefício",
+    "auxílio-acidente INSS",
+    "acidente de trabalho"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "answer": "O auxílio-acidente é uma indenização mensal de 50% do salário de benefício para quem ficou com sequela de acidente que reduz a capacidade para o trabalho habitual. Não exige carência, pode ser recebido junto com o salário e é pago até a aposentadoria. Têm direito empregados, empregados domésticos, trabalhadores avulsos e segurados especiais.",
+  "introduction": [
+    "Um acidente pode deixar uma sequela que não impede o trabalho, mas o torna mais difícil: um dedo que não dobra, perda de força na mão, dor no joelho ao ficar em pé. Para essas situações existe o auxílio-acidente.",
+    "É um benefício pouco conhecido, porque não substitui o salário: ele indeniza a perda de capacidade. Este guia explica quem tem direito, como o valor é calculado e como pedir."
+  ],
+  "sections": [
+    {
+      "heading": "Quem tem direito",
+      "paragraphs": [
+        "Podem receber o auxílio-acidente o empregado com carteira assinada, o empregado doméstico, o trabalhador avulso e o segurado especial rural. O contribuinte individual (autônomo) e o facultativo não têm direito a esse benefício."
+      ],
+      "bullets": [
+        "Ter qualidade de segurado na data do acidente.",
+        "Ter sofrido acidente de qualquer natureza — no trabalho ou fora dele — ou doença ocupacional.",
+        "Ficar com sequela permanente, já consolidada, que reduza a capacidade para o trabalho que exercia."
+      ],
+      "note": "Não há carência: o benefício é devido mesmo para quem contribuiu por pouco tempo."
+    },
+    {
+      "heading": "O que conta como sequela",
+      "paragraphs": [
+        "A sequela precisa reduzir a capacidade para o trabalho habitual, sem impedi-lo totalmente. Exemplos comuns são perda de movimento de dedos ou articulações, encurtamento de membro, perda parcial de força e limitações que exigem mais esforço para a mesma tarefa.",
+        "O Superior Tribunal de Justiça entende que o grau da redução não importa: mesmo uma redução leve, se comprovada, pode dar direito ao benefício."
+      ]
+    },
+    {
+      "heading": "Valor e cálculo",
+      "paragraphs": [
+        "O auxílio-acidente corresponde a 50% do salário de benefício, calculado a partir da média dos salários de contribuição. Como é uma indenização e não substitui o salário, o valor pode ficar abaixo do salário mínimo.",
+        "A forma de calcular o salário de benefício mudou depois da Reforma e ainda gera discussão. Por isso, vale conferir na carta de concessão qual base o INSS usou."
+      ]
+    },
+    {
+      "heading": "Quando começa e quando termina",
+      "paragraphs": [
+        "O benefício começa no dia seguinte ao fim do auxílio por incapacidade temporária, quando houver. Ele continua sendo pago mesmo que você volte a trabalhar, mude de emprego ou seja demitido.",
+        "O pagamento termina com a aposentadoria ou com o falecimento. Desde 1997, o auxílio-acidente não pode ser acumulado com nenhuma aposentadoria."
+      ]
+    },
+    {
+      "heading": "O que acumula com o auxílio-acidente",
+      "paragraphs": [
+        "A lei diz que receber salário ou outro benefício, com exceção de aposentadoria, não interrompe o auxílio-acidente. Por isso, ele convive com o emprego, com um novo afastamento por outra doença e com o salário-maternidade, por exemplo.",
+        "Quando chega a aposentadoria, o auxílio-acidente acaba, mas não some da conta: o valor mensal dele entra nos salários de contribuição usados no cálculo da aposentadoria, o que ajuda a compor a média."
+      ],
+      "table": {
+        "caption": "Auxílio-acidente e outras rendas",
+        "head": [
+          "Situação",
+          "Pode receber junto?"
+        ],
+        "rows": [
+          [
+            "Salário de emprego",
+            "Sim"
+          ],
+          [
+            "Auxílio por incapacidade temporária por outro motivo",
+            "Sim"
+          ],
+          [
+            "Salário-maternidade",
+            "Sim"
+          ],
+          [
+            "Qualquer aposentadoria",
+            "Não: o auxílio-acidente termina"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Como pedir",
+      "paragraphs": [
+        "Muitas vezes o INSS já deveria analisar a sequela na alta do benefício temporário — mas nem sempre isso acontece, e vale conferir."
+      ],
+      "steps": [
+        "Reúna laudos que descrevam a sequela e a limitação funcional, não só o diagnóstico.",
+        "Separe os documentos do acidente: a CAT, no acidente de trabalho, o boletim de ocorrência ou o registro de atendimento médico.",
+        "Se você recebeu auxílio por incapacidade temporária, verifique se o INSS analisou a sequela na alta.",
+        "Se não analisou, peça o auxílio-acidente pelo Meu INSS ou pelo 135 e compareça à perícia.",
+        "Em caso de negativa, recorra em 30 dias ou leve o caso à Justiça."
+      ],
+      "see": "pericia-do-inss"
+    },
+    {
+      "heading": "Há prazo para pedir?",
+      "paragraphs": [
+        "Não há prazo para pedir o benefício, mas as parcelas atrasadas prescrevem em cinco anos. Quem demora a pedir perde os valores mais antigos — por isso, vale agir assim que a sequela estiver definida."
+      ],
+      "see": "inss-negou-beneficio-recurso"
+    }
+  ],
+  "conclusion": "O auxílio-acidente indeniza quem ficou com sequela que reduz a capacidade de trabalho: 50% do salário de benefício, sem carência, acumulável com o salário e pago até a aposentadoria. Empregados, domésticos, avulsos e segurados especiais têm direito. Laudos que descrevam a limitação são o centro do pedido.",
+  "questions": [
+    {
+      "question": "Acidente fora do trabalho dá direito ao auxílio-acidente?",
+      "answer": "Sim. Desde 1995, a lei fala em acidente de qualquer natureza. Um acidente de moto no fim de semana ou uma queda em casa podem dar direito, se deixarem sequela que reduza a capacidade de trabalho."
+    },
+    {
+      "question": "Autônomo tem direito ao auxílio-acidente?",
+      "answer": "Não. O contribuinte individual e o facultativo estão fora da lista de quem pode receber esse benefício."
+    },
+    {
+      "question": "Fui demitido. Perco o auxílio-acidente?",
+      "answer": "Não. O benefício não depende do emprego: continua sendo pago até a aposentadoria."
+    },
+    {
+      "question": "Perda auditiva dá direito ao auxílio-acidente?",
+      "answer": "Pode dar. Para a perda auditiva, o regulamento exige que se comprove a relação com o trabalho e a redução da capacidade para a atividade habitual. O grau da perda, sozinho, não exclui o direito, segundo o Superior Tribunal de Justiça."
+    },
+    {
+      "question": "O auxílio-acidente entra no cálculo da aposentadoria?",
+      "answer": "Sim. A lei manda somar o valor mensal do auxílio-acidente aos salários de contribuição no cálculo de qualquer aposentadoria. Ao se aposentar, a pessoa deixa de receber o auxílio, mas ele ajuda a compor a média."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lei 8.213/1991, arts. 18, § 1º, 26, 31, 86 e 103",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+    },
+    {
+      "label": "Decreto 3.048/1999, art. 104",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
+    },
+    {
+      "label": "Meu INSS: pedido de auxílio-acidente",
+      "url": "https://meu.inss.gov.br/"
+    }
+  ],
+  "related": [
+    "pericia-do-inss",
+    "aposentadoria-por-incapacidade-permanente",
+    "limbo-previdenciario"
+  ]
+}

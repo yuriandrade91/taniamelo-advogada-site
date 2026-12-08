@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "informacoes-publicas",
+      "type": "skill-md",
+      "description": "Consultar as informações públicas do escritório (serviços, dúvidas frequentes, guias do blog e contato) e encaminhar a pessoa à equipe, sem prometer resultado.",
+      "url": "https://taniameloadvogada.com.br/.well-known/agent-skills/informacoes-publicas/SKILL.md",
+      "digest": "sha256:29ccfb2aece024a6a464f55719140467f4aaff4502d99ea7b84944d4a30fb890"
+    }
+  ]
+}

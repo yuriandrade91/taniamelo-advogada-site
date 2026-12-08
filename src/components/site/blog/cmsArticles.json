@@ -1,0 +1,2464 @@
+[
+  {
+    "slug": "aposentadoria-por-idade",
+    "category": "Aposentadorias",
+    "title": "Aposentadoria por idade: requisitos, valor e como pedir em 2026",
+    "seoTitle": "Aposentadoria por idade: requisitos em 2026",
+    "summary": "Idade mínima, tempo de contribuição, carência e cálculo da aposentadoria por idade depois da Reforma, com o passo a passo para conferir o CNIS e pedir.",
+    "keywords": [
+      "aposentadoria por idade",
+      "idade mínima INSS",
+      "carência de 180 meses",
+      "cálculo da aposentadoria",
+      "Meu INSS"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "Em 2026, a aposentadoria por idade urbana exige 62 anos para mulheres e 65 para homens, com pelo menos 15 anos de contribuição e 180 meses de carência. Homens que começaram a contribuir depois de 13/11/2019 precisam de 20 anos. O valor parte de 60% da média de todos os salários desde julho de 1994.",
+    "introduction": [
+      "A aposentadoria por idade é o benefício mais pedido ao INSS e também um dos que mais esbarram em detalhes: um vínculo que não aparece no CNIS, contribuições pagas abaixo do mínimo ou uma carência que não fecha. A idade é só o primeiro requisito.",
+      "Este guia reúne as regras em vigor depois da Reforma da Previdência (Emenda Constitucional 103/2019), mostra como o valor é calculado e traz um roteiro para conferir o histórico antes de fazer o pedido."
+    ],
+    "sections": [
+      {
+        "heading": "Requisitos da aposentadoria por idade em 2026",
+        "paragraphs": [
+          "Os requisitos dependem do sexo e de quando você começou a contribuir. A data de corte é 13 de novembro de 2019, quando a Reforma da Previdência entrou em vigor.",
+          "Além da idade e do tempo de contribuição, é preciso cumprir a carência: 180 contribuições mensais. A diferença é sutil, mas importa. Tempo de contribuição soma todos os meses trabalhados ou pagos; carência conta só as contribuições aceitas para esse fim. Contribuições pagas em atraso por quem trabalha por conta própria, por exemplo, podem contar como tempo e não contar como carência."
+        ],
+        "table": {
+          "caption": "Requisitos da aposentadoria por idade em 2026",
+          "head": [
+            "Situação",
+            "Idade mínima",
+            "Tempo de contribuição"
+          ],
+          "rows": [
+            [
+              "Mulher, em qualquer data de filiação",
+              "62 anos",
+              "15 anos"
+            ],
+            [
+              "Homem que já contribuía até 13/11/2019",
+              "65 anos",
+              "15 anos"
+            ],
+            [
+              "Homem que começou a contribuir depois de 13/11/2019",
+              "65 anos",
+              "20 anos"
+            ],
+            [
+              "Trabalhador rural (mulher / homem)",
+              "55 / 60 anos",
+              "15 anos de atividade rural"
+            ]
+          ]
+        },
+        "note": "Quem completou todos os requisitos antes de 13/11/2019 tem direito adquirido às regras antigas, inclusive ao cálculo anterior, mesmo que peça o benefício agora."
+      },
+      {
+        "heading": "O que mudou para quem já contribuía antes da Reforma",
+        "paragraphs": [
+          "Para as mulheres que já eram filiadas ao INSS em 13/11/2019, a idade mínima subiu aos poucos: era de 60 anos em 2019 e aumentou seis meses por ano até chegar a 62 anos em 2023. Para os homens filiados antes da Reforma, a idade continuou em 65 anos e o tempo mínimo, em 15 anos.",
+          "A mudança que mais pesa no bolso foi a do cálculo. Antes, a média usava os 80% maiores salários e o valor partia de 70%. Agora entram todos os salários desde julho de 1994, e o percentual parte de 60%.",
+          "Quem trabalhou no campo e na cidade tem ainda a aposentadoria híbrida, que soma os dois períodos e segue as idades da aposentadoria urbana."
+        ],
+        "see": "regras-de-transicao-aposentadoria"
+      },
+      {
+        "heading": "Como o valor é calculado",
+        "paragraphs": [
+          "O cálculo tem duas etapas. Primeiro, o INSS faz a média de todos os salários de contribuição desde julho de 1994, corrigidos monetariamente. Depois, aplica um percentual sobre essa média.",
+          "O percentual começa em 60% e sobe 2 pontos para cada ano de contribuição acima de 15 anos, no caso das mulheres, ou acima de 20 anos, no caso dos homens. O resultado nunca fica abaixo do salário mínimo nem acima do teto do INSS."
+        ],
+        "table": {
+          "caption": "Percentual aplicado sobre a média, por tempo de contribuição",
+          "head": [
+            "Tempo de contribuição",
+            "Mulher",
+            "Homem"
+          ],
+          "rows": [
+            [
+              "15 anos",
+              "60%",
+              "60%"
+            ],
+            [
+              "20 anos",
+              "70%",
+              "60%"
+            ],
+            [
+              "25 anos",
+              "80%",
+              "70%"
+            ],
+            [
+              "30 anos",
+              "90%",
+              "80%"
+            ],
+            [
+              "35 anos",
+              "100%",
+              "90%"
+            ]
+          ]
+        },
+        "note": "A tabela mostra só o percentual. O valor final depende da média de cada pessoa — por isso a simulação com o CNIS corrigido é o que dá um número confiável."
+      },
+      {
+        "heading": "Passo a passo para conferir antes de pedir",
+        "paragraphs": [
+          "Muitas negativas e muitos benefícios calculados a menor nascem de dados incompletos no CNIS. Vale reservar algumas horas para esta conferência antes de fazer o pedido."
+        ],
+        "steps": [
+          "Entre no Meu INSS com a conta Gov.br e baixe o “Extrato de Contribuição (CNIS)” em PDF.",
+          "Compare cada vínculo com a carteira de trabalho: nome da empresa, data de entrada e data de saída.",
+          "Confira os salários mês a mês com contracheques ou carnês. Meses sem valor ou com valor muito baixo merecem atenção.",
+          "Procure no extrato o indicador PREC-MENOR-MIN: ele marca contribuições abaixo do salário mínimo, que não contam sem ajuste.",
+          "Use o serviço “Simular aposentadoria” do Meu INSS para ver a data provável, lembrando que a simulação usa apenas o que está no CNIS.",
+          "Reúna os documentos dos períodos que faltam ou estão errados e peça a correção do CNIS antes do pedido ou junto com ele.",
+          "Faça o pedido de aposentadoria por idade urbana pelo Meu INSS ou pelo telefone 135 e acompanhe as exigências até a decisão."
+        ],
+        "see": "cnis-extrato-previdenciario"
+      },
+      {
+        "heading": "Vale a pena esperar para se aposentar?",
+        "paragraphs": [
+          "Depois de cumprir os requisitos, cada ano completo a mais de contribuição soma 2 pontos percentuais ao benefício, para sempre. Com uma média de R$ 3.000, por exemplo, um ano a mais representa R$ 60 por mês.",
+          "Por outro lado, esperar significa deixar de receber enquanto isso. A conta depende da média, de quanto você ainda consegue contribuir e de haver ou não uma regra de transição mais vantajosa. É uma decisão para tomar com os números do seu histórico, não com regra de bolso."
+        ]
+      },
+      {
+        "heading": "Documentos para o pedido",
+        "paragraphs": [
+          "Pelo Meu INSS, os documentos são enviados em arquivo digital. Prefira PDFs legíveis, um arquivo por documento, com nomes que digam o que são."
+        ],
+        "bullets": [
+          "Documento de identificação com foto e CPF.",
+          "Todas as carteiras de trabalho, inclusive as antigas.",
+          "Carnês, guias (GPS) ou DAS de períodos em que você contribuiu por conta própria.",
+          "Contracheques, termos de rescisão ou extrato do FGTS de períodos com dado faltando no CNIS.",
+          "Certidão de Tempo de Contribuição (CTC), se você trabalhou no serviço público com regime próprio.",
+          "Certidão de casamento ou de averbação, se o nome mudou ao longo da vida."
+        ],
+        "see": "documentos-para-aposentadoria"
+      }
+    ],
+    "conclusion": "A aposentadoria por idade exige três coisas ao mesmo tempo: idade, tempo de contribuição e carência. Em 2026, a idade é de 62 anos para mulheres e 65 para homens. O que costuma decidir o pedido e o valor é a qualidade do CNIS: confira o extrato antes de pedir e corrija o que faltar.",
+    "questions": [
+      {
+        "question": "Quem nunca contribuiu pode se aposentar por idade?",
+        "answer": "Não. A aposentadoria exige no mínimo 15 anos de contribuição. Quem tem 65 anos ou mais e vive em família de baixa renda pode ter direito ao BPC/LOAS, um benefício assistencial de um salário mínimo, que não paga 13º nem deixa pensão."
+      },
+      {
+        "question": "Posso continuar trabalhando depois de me aposentar por idade?",
+        "answer": "Sim. A aposentadoria por idade não impede o trabalho. Se você continuar com carteira assinada, as contribuições seguem sendo descontadas, mas não geram uma nova aposentadoria nem aumentam a atual."
+      },
+      {
+        "question": "O tempo de trabalho rural conta na aposentadoria por idade urbana?",
+        "answer": "Pode contar pela aposentadoria híbrida, que soma períodos rurais e urbanos para quem atinge a idade da aposentadoria urbana. O tempo rural precisa ser comprovado com documentos da época."
+      },
+      {
+        "question": "A aposentadoria por idade tem 13º salário?",
+        "answer": "Sim. Toda aposentadoria do INSS paga o abono anual, conhecido como 13º, em geral em duas parcelas ao longo do ano."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Emenda Constitucional 103/2019 (Reforma da Previdência), arts. 18, 19 e 26",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm"
+      },
+      {
+        "label": "Lei 8.213/1991, arts. 25, 27 e 48",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+      },
+      {
+        "label": "Meu INSS: extrato CNIS, simulação e pedido",
+        "url": "https://meu.inss.gov.br/"
+      }
+    ],
+    "related": [
+      "regras-de-transicao-aposentadoria",
+      "cnis-extrato-previdenciario",
+      "documentos-para-aposentadoria"
+    ]
+  },
+  {
+    "slug": "regras-de-transicao-aposentadoria",
+    "category": "Aposentadorias",
+    "title": "Regras de transição da aposentadoria: tabela de 2026 e como comparar",
+    "seoTitle": "Regras de transição do INSS em 2026",
+    "summary": "Pontos, idade mínima progressiva e pedágios de 50% e 100%: os números de 2026 de cada regra de transição e como descobrir qual vale mais no seu caso.",
+    "keywords": [
+      "regras de transição",
+      "regra de pontos 2026",
+      "idade mínima progressiva",
+      "pedágio de 50%",
+      "pedágio de 100%"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "As regras de transição valem para quem já contribuía até 13/11/2019. Em 2026, a regra de pontos pede 93 pontos (mulher) ou 103 (homem), e a da idade mínima progressiva, 59 anos e 6 meses ou 64 anos e 6 meses. Nas duas, o tempo mínimo é de 30 anos de contribuição (mulher) ou 35 (homem). Os pedágios de 50% e 100% têm requisitos próprios.",
+    "introduction": [
+      "A Reforma da Previdência acabou com a aposentadoria por tempo de contribuição sem idade mínima. Para não mudar tudo de uma vez para quem já estava no meio do caminho, criou quatro regras de transição — e a mesma pessoa pode cumprir mais de uma.",
+      "Cada regra tem requisitos e cálculo diferentes. Escolher a primeira que aparece pode significar se aposentar mais tarde do que o necessário ou receber menos pelo resto da vida."
+    ],
+    "sections": [
+      {
+        "heading": "Quem pode usar as regras de transição",
+        "paragraphs": [
+          "As quatro regras valem para quem se filiou ao INSS até 13 de novembro de 2019, data em que a Emenda Constitucional 103 entrou em vigor. Basta ter trabalhado com contribuição ou contribuído antes dessa data.",
+          "Quem começou a contribuir depois segue a regra permanente: 62 anos (mulher) ou 65 (homem), com 15 ou 20 anos de contribuição. E quem já tinha cumprido todos os requisitos antes da Reforma tem direito adquirido às regras antigas."
+        ],
+        "see": "aposentadoria-por-idade"
+      },
+      {
+        "heading": "Regra de pontos: idade mais tempo de contribuição",
+        "paragraphs": [
+          "Nesta regra, você soma a sua idade e o seu tempo de contribuição, contando também meses e dias. Além de atingir os pontos, precisa ter pelo menos 30 anos de contribuição (mulher) ou 35 (homem).",
+          "A pontuação exigida sobe 1 ponto em todo 1º de janeiro, até chegar a 100 pontos para mulheres e 105 para homens."
+        ],
+        "table": {
+          "caption": "Pontos exigidos na regra de pontos, por ano",
+          "head": [
+            "Ano",
+            "Mulher",
+            "Homem"
+          ],
+          "rows": [
+            [
+              "2026",
+              "93",
+              "103"
+            ],
+            [
+              "2027",
+              "94",
+              "104"
+            ],
+            [
+              "2028",
+              "95",
+              "105"
+            ],
+            [
+              "2029",
+              "96",
+              "105"
+            ],
+            [
+              "2030",
+              "97",
+              "105"
+            ]
+          ]
+        },
+        "note": "Exemplo: uma mulher com 58 anos de idade e 35 anos de contribuição soma 93 pontos e cumpre a regra em 2026."
+      },
+      {
+        "heading": "Idade mínima progressiva",
+        "paragraphs": [
+          "Aqui, além do tempo mínimo de 30 anos (mulher) ou 35 (homem), é preciso ter uma idade mínima que sobe seis meses a cada ano. A idade dos homens para de subir em 2027, aos 65 anos; a das mulheres continua até 62 anos, em 2031.",
+          "Nas regras de pontos e da idade progressiva, o valor segue o cálculo geral: 60% da média de todos os salários desde julho de 1994, mais 2% por ano de contribuição acima de 15 anos (mulher) ou 20 anos (homem)."
+        ],
+        "table": {
+          "caption": "Idade mínima na regra da idade progressiva, por ano",
+          "head": [
+            "Ano",
+            "Mulher",
+            "Homem"
+          ],
+          "rows": [
+            [
+              "2026",
+              "59 anos e 6 meses",
+              "64 anos e 6 meses"
+            ],
+            [
+              "2027",
+              "60 anos",
+              "65 anos"
+            ],
+            [
+              "2028",
+              "60 anos e 6 meses",
+              "65 anos"
+            ],
+            [
+              "2029",
+              "61 anos",
+              "65 anos"
+            ],
+            [
+              "2031",
+              "62 anos",
+              "65 anos"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Pedágio de 50%",
+        "paragraphs": [
+          "Esta regra é só para quem, em 13/11/2019, estava a menos de dois anos de se aposentar pelas regras antigas: mais de 28 anos de contribuição (mulher) ou mais de 33 (homem).",
+          "A pessoa precisa completar 30 ou 35 anos de contribuição e cumprir um pedágio de 50% do tempo que faltava na data da Reforma. Não há idade mínima, mas o valor é multiplicado pelo fator previdenciário, que reduz bastante o benefício de quem se aposenta mais jovem."
+        ],
+        "note": "Exemplo: um homem com 34 anos de contribuição em 13/11/2019 precisava de mais 1 ano. Com o pedágio de 50%, passa a precisar de 1 ano e 6 meses — 35 anos e 6 meses no total."
+      },
+      {
+        "heading": "Pedágio de 100%",
+        "paragraphs": [
+          "Exige idade mínima de 57 anos (mulher) ou 60 (homem), 30 ou 35 anos de contribuição e um pedágio igual ao tempo que faltava em 13/11/2019. Na prática, a pessoa contribui o dobro do período que faltava.",
+          "A vantagem está no cálculo: o benefício corresponde a 100% da média de todos os salários, sem o redutor do fator previdenciário. Por isso, mesmo não sendo a mais rápida, muitas vezes é a regra de maior valor."
+        ],
+        "note": "Exemplo: uma mulher com 26 anos de contribuição em 13/11/2019 precisava de mais 4 anos. Com o pedágio de 100%, precisa de 8 anos contados da Reforma, além dos 57 anos de idade."
+      },
+      {
+        "heading": "Como comparar as regras e escolher",
+        "paragraphs": [
+          "A comparação só é confiável com o CNIS corrigido. Depois disso, calcule para cada regra a data em que você cumpre os requisitos e o valor estimado nessa data."
+        ],
+        "table": {
+          "caption": "Resumo das quatro regras de transição",
+          "head": [
+            "Regra",
+            "Requisito principal",
+            "Valor"
+          ],
+          "rows": [
+            [
+              "Pontos",
+              "93 (M) ou 103 (H) pontos em 2026, com 30 ou 35 anos de contribuição",
+              "60% da média + 2% por ano acima de 15 (M) ou 20 (H) anos"
+            ],
+            [
+              "Idade progressiva",
+              "59a6m (M) ou 64a6m (H) em 2026, com 30 ou 35 anos de contribuição",
+              "60% da média + 2% por ano acima de 15 (M) ou 20 (H) anos"
+            ],
+            [
+              "Pedágio de 50%",
+              "Mais de 28 (M) ou 33 (H) anos em 13/11/2019 + 50% do que faltava",
+              "Média × fator previdenciário"
+            ],
+            [
+              "Pedágio de 100%",
+              "57 (M) ou 60 (H) anos de idade + 100% do que faltava",
+              "100% da média"
+            ]
+          ]
+        },
+        "steps": [
+          "Corrija o CNIS e inclua os períodos que faltam, como tempo rural, especial convertido ou de serviço público.",
+          "Calcule a data em que você cumpre cada regra.",
+          "Estime o valor em cada data, com a sua média real.",
+          "Compare quanto você receberia em cada cenário ao longo dos anos, não só no primeiro mês.",
+          "Faça o pedido e confira, na carta de concessão, qual regra o INSS aplicou."
+        ],
+        "see": "cnis-extrato-previdenciario"
+      }
+    ],
+    "conclusion": "Quem já contribuía antes de 13/11/2019 pode ter até quatro caminhos para se aposentar. Em 2026, a regra de pontos pede 93 ou 103 pontos, e a da idade progressiva, 59 anos e 6 meses ou 64 anos e 6 meses. A melhor regra é a que combina data e valor no seu histórico — e isso só aparece comparando todas.",
+    "questions": [
+      {
+        "question": "Comecei a contribuir em 2020. Posso usar alguma regra de transição?",
+        "answer": "Não. As regras de transição são para quem se filiou até 13/11/2019. Para quem começou depois, vale a regra permanente: 62 anos (mulher) ou 65 (homem), com 15 ou 20 anos de contribuição."
+      },
+      {
+        "question": "O tempo de atividade especial entra na conta?",
+        "answer": "O tempo especial trabalhado até 13/11/2019 pode ser convertido em tempo comum com acréscimo — para um homem em atividade de 25 anos, cada ano vale 1,4. Depois dessa data, a conversão não é mais permitida."
+      },
+      {
+        "question": "Professor tem regras de transição diferentes?",
+        "answer": "Sim. Professores da educação básica têm pontuação e idades menores. Em 2026, a regra de pontos do professor pede 88 pontos (mulher) ou 98 (homem)."
+      },
+      {
+        "question": "Os números mudam todo ano?",
+        "answer": "Na regra de pontos e na da idade progressiva, sim: mudam em 1º de janeiro. Por isso, um planejamento feito em um ano precisa ser revisto no seguinte."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Emenda Constitucional 103/2019, arts. 15, 16, 17, 20 e 26",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm"
+      },
+      {
+        "label": "Lei 8.213/1991 (texto compilado)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+      },
+      {
+        "label": "Meu INSS: simulação de aposentadoria",
+        "url": "https://meu.inss.gov.br/"
+      }
+    ],
+    "related": [
+      "aposentadoria-por-idade",
+      "aposentadoria-do-professor",
+      "aposentadoria-especial-ppp"
+    ]
+  },
+  {
+    "slug": "aposentadoria-especial-ppp",
+    "category": "Aposentadorias",
+    "title": "Aposentadoria especial: PPP, agentes nocivos e regras depois da Reforma",
+    "seoTitle": "Aposentadoria especial e PPP: como funciona",
+    "summary": "Trabalhou exposto a ruído, calor, agentes químicos ou biológicos? Veja como o PPP comprova o tempo especial, os limites de ruído e as regras desde 2019.",
+    "keywords": [
+      "aposentadoria especial",
+      "PPP",
+      "perfil profissiográfico previdenciário",
+      "tempo especial",
+      "agentes nocivos"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "A aposentadoria especial é para quem trabalhou exposto a agentes nocivos à saúde por 15, 20 ou 25 anos, conforme a atividade. Quem começou a contribuir depois de 13/11/2019 também precisa de idade mínima: 55, 58 ou 60 anos. A prova principal é o PPP, o Perfil Profissiográfico Previdenciário, emitido pela empresa com base em laudo técnico.",
+    "introduction": [
+      "Ruído de máquinas, calor de fornos, solventes, poeira mineral, contato com pacientes e com material contaminado: quem trabalhou nessas condições pode ter direito a se aposentar mais cedo ou a contar esse tempo com acréscimo.",
+      "O direito, porém, não vem do nome da profissão. Ele depende de provar, período por período, a exposição a agentes nocivos — e é aí que o PPP entra."
+    ],
+    "sections": [
+      {
+        "heading": "O que conta como tempo especial",
+        "paragraphs": [
+          "Tempo especial é o período em que a pessoa trabalhou exposta, de forma habitual e permanente, a agentes físicos, químicos ou biológicos prejudiciais à saúde, acima dos limites de tolerância. Exposição eventual ou ocasional não basta.",
+          "Até 28/04/1995, algumas profissões eram reconhecidas como especiais apenas pela categoria, como médicos, enfermeiros e outras listadas nos decretos da época. A partir dessa data, passou a ser necessário comprovar a exposição efetiva."
+        ],
+        "bullets": [
+          "Agentes físicos: ruído, calor, vibração e radiações ionizantes.",
+          "Agentes químicos: benzeno, solventes, hidrocarbonetos, poeira de sílica e fumos metálicos, entre outros.",
+          "Agentes biológicos: contato com pacientes com doenças infectocontagiosas ou com material contaminado, comum em hospitais e laboratórios."
+        ]
+      },
+      {
+        "heading": "Regras depois da Reforma da Previdência",
+        "paragraphs": [
+          "Para quem começou a contribuir depois de 13/11/2019, a aposentadoria especial passou a exigir idade mínima. Quem já contribuía antes pode usar uma regra de transição por pontos, que soma idade e tempo de contribuição, desde que tenha o tempo de exposição exigido.",
+          "O valor segue o cálculo geral: 60% da média de todos os salários, mais 2% por ano acima de 20 anos de contribuição. Para as mulheres e nas atividades de 15 anos, o acréscimo conta a partir de 15 anos."
+        ],
+        "table": {
+          "caption": "Requisitos da aposentadoria especial depois da Reforma",
+          "head": [
+            "Atividade",
+            "Regra permanente: idade mínima",
+            "Transição: pontos"
+          ],
+          "rows": [
+            [
+              "15 anos de exposição",
+              "55 anos",
+              "66 pontos"
+            ],
+            [
+              "20 anos de exposição",
+              "58 anos",
+              "76 pontos"
+            ],
+            [
+              "25 anos de exposição",
+              "60 anos",
+              "86 pontos"
+            ]
+          ]
+        },
+        "note": "A grande maioria das atividades especiais é de 25 anos. As de 15 e 20 anos se restringem a casos como mineração subterrânea e exposição ao amianto."
+      },
+      {
+        "heading": "Conversão de tempo especial em comum",
+        "paragraphs": [
+          "Quem não completa o tempo da aposentadoria especial ainda pode aproveitar os períodos especiais em outras aposentadorias, convertendo-os em tempo comum com acréscimo.",
+          "A Reforma limitou essa conversão aos períodos trabalhados até 13/11/2019. O que foi trabalhado depois conta apenas como tempo comum."
+        ],
+        "table": {
+          "caption": "Conversão de atividade especial de 25 anos em tempo comum",
+          "head": [
+            "Quem",
+            "Fator",
+            "10 anos especiais viram"
+          ],
+          "rows": [
+            [
+              "Homem",
+              "1,4",
+              "14 anos"
+            ],
+            [
+              "Mulher",
+              "1,2",
+              "12 anos"
+            ]
+          ]
+        },
+        "see": "regras-de-transicao-aposentadoria"
+      },
+      {
+        "heading": "O PPP: o que precisa constar",
+        "paragraphs": [
+          "O Perfil Profissiográfico Previdenciário (PPP) é o documento em que a empresa descreve as atividades do trabalhador e os agentes a que ele esteve exposto. A lei obriga a empresa a mantê-lo atualizado e a entregar uma cópia na rescisão do contrato.",
+          "O PPP é preenchido com base no Laudo Técnico das Condições Ambientais do Trabalho (LTCAT), assinado por engenheiro de segurança ou médico do trabalho. Desde 2023, o documento é emitido em formato eletrônico, a partir das informações que a empresa envia ao eSocial."
+        ],
+        "bullets": [
+          "Período de cada função e setor, sem lacunas entre as datas.",
+          "Descrição das atividades que mostre a exposição habitual e permanente.",
+          "Agente nocivo com intensidade ou concentração — o ruído em decibéis, por exemplo — e a técnica de medição.",
+          "Informação sobre equipamentos de proteção individual e coletiva.",
+          "Nome e registro do profissional responsável pelos registros ambientais em cada período.",
+          "Assinatura e identificação do representante da empresa."
+        ]
+      },
+      {
+        "heading": "Ruído e EPI: os pontos que mais geram negativa",
+        "paragraphs": [
+          "O ruído é o agente mais comum nos pedidos, e o limite de tolerância mudou ao longo do tempo. O PPP precisa mostrar a medição de cada período, comparada com o limite da época.",
+          "Sobre os equipamentos de proteção, o Supremo Tribunal Federal decidiu que o EPI eficaz pode afastar o tempo especial — com uma exceção: no caso do ruído, o protetor auricular não descaracteriza a especialidade."
+        ],
+        "table": {
+          "caption": "Limites de ruído ao longo do tempo",
+          "head": [
+            "Período",
+            "Considerado especial acima de"
+          ],
+          "rows": [
+            [
+              "Até 05/03/1997",
+              "80 dB"
+            ],
+            [
+              "De 06/03/1997 a 18/11/2003",
+              "90 dB"
+            ],
+            [
+              "A partir de 19/11/2003",
+              "85 dB"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Médicos, enfermeiros e outros profissionais de saúde",
+        "paragraphs": [
+          "Na área da saúde, o agente mais comum é o biológico: contato com pacientes com doenças infectocontagiosas ou manuseio de material contaminado. Até 28/04/1995, médicos e enfermeiros tinham enquadramento pela categoria profissional; depois, é preciso mostrar a exposição no PPP.",
+          "A exposição precisa fazer parte da rotina, não ser esporádica. Setores como pronto-socorro, UTI, centro cirúrgico, isolamento e laboratório costumam ter mais elementos para isso, mas cada período depende do que o documento descreve.",
+          "Profissionais autônomos, como médicos que atendem em consultório próprio, também podem ter tempo especial reconhecido, desde que comprovem a exposição com laudos e outros documentos."
+        ]
+      },
+      {
+        "heading": "Como conseguir e conferir o PPP",
+        "paragraphs": [
+          "O PPP de cada empresa é a peça central do pedido. Vale reunir todos antes de pedir, porque um documento incompleto é o motivo mais comum de períodos não reconhecidos."
+        ],
+        "steps": [
+          "Peça o PPP ao setor de recursos humanos de cada empresa, por escrito, e guarde o protocolo.",
+          "Confira se as datas e as funções batem com a carteira de trabalho.",
+          "Se o PPP vier incompleto ou sem medições, peça a correção e o LTCAT correspondente.",
+          "Se a empresa fechou, procure o sindicato, a massa falida ou laudos de empresas do mesmo ramo; na Justiça, é possível pedir perícia.",
+          "Junte contracheques com adicional de insalubridade ou periculosidade como reforço, sabendo que eles, sozinhos, não provam tempo especial."
+        ],
+        "see": "documentos-para-aposentadoria"
+      }
+    ],
+    "conclusion": "A aposentadoria especial depende de prova, período por período. Com o PPP completo, o tempo pode render a aposentadoria especial ou, nos períodos até 13/11/2019, ser convertido com acréscimo em outra aposentadoria. Antes de pedir, confira datas, agentes e medições de cada documento.",
+    "questions": [
+      {
+        "question": "Quem se aposenta pela especial pode continuar no mesmo trabalho?",
+        "answer": "Não na mesma condição. O Supremo Tribunal Federal decidiu que o aposentado especial que continua ou volta a trabalhar exposto a agentes nocivos tem o benefício suspenso. Trabalhar em outra atividade, sem exposição, é permitido."
+      },
+      {
+        "question": "A empresa fechou. Como provar o tempo especial?",
+        "answer": "É possível usar documentos de outras fontes: laudos de empresas do mesmo ramo, registros do sindicato, PPPs de colegas da mesma função e, na Justiça, perícia técnica em empresa semelhante. A análise é feita caso a caso."
+      },
+      {
+        "question": "O adicional de insalubridade garante tempo especial?",
+        "answer": "Não automaticamente. O adicional é um direito trabalhista, com critérios próprios. Ele ajuda como indício, mas o INSS e a Justiça exigem o PPP ou um laudo que mostre a exposição acima dos limites."
+      },
+      {
+        "question": "Como pedir a aposentadoria especial?",
+        "answer": "Pelo Meu INSS, anexando o PPP de cada empresa e, se houver, o LTCAT. Períodos que o INSS não reconhecer podem ser discutidos em recurso ou na Justiça."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lei 8.213/1991, arts. 57 e 58",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+      },
+      {
+        "label": "Decreto 3.048/1999, arts. 64 a 70 e Anexo IV",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
+      },
+      {
+        "label": "Emenda Constitucional 103/2019, arts. 19, 21, 25 e 26",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm"
+      }
+    ],
+    "related": [
+      "regras-de-transicao-aposentadoria",
+      "documentos-para-aposentadoria",
+      "inss-negou-beneficio-recurso"
+    ]
+  },
+  {
+    "slug": "aposentadoria-pessoa-com-deficiencia",
+    "category": "Aposentadorias",
+    "title": "Aposentadoria da pessoa com deficiência: tempo reduzido, graus e avaliação",
+    "seoTitle": "Aposentadoria da pessoa com deficiência",
+    "summary": "A Lei Complementar 142 reduz o tempo de contribuição conforme o grau da deficiência e permite aposentar aos 55 ou 60 anos. Veja requisitos, avaliação e provas.",
+    "keywords": [
+      "aposentadoria da pessoa com deficiência",
+      "LC 142",
+      "aposentadoria PcD",
+      "avaliação biopsicossocial",
+      "grau de deficiência"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "A aposentadoria da pessoa com deficiência, prevista na Lei Complementar 142/2013, permite se aposentar sem idade mínima com 25, 29 ou 33 anos de contribuição (homem) ou 20, 24 ou 28 (mulher), conforme o grau — grave, moderado ou leve. Ou por idade: 60 anos (homem) ou 55 (mulher), com 15 anos de contribuição na condição de pessoa com deficiência.",
+    "introduction": [
+      "Quem trabalha com deficiência enfrenta barreiras que outras pessoas não enfrentam, e a lei reconhece isso com uma aposentadoria de requisitos menores. A Reforma de 2019 manteve essas regras. Mesmo assim, é um dos benefícios menos conhecidos e mais negados por falta de prova.",
+      "O ponto central não é o diagnóstico, mas a avaliação de como a deficiência afeta a vida e o trabalho. Este guia explica os requisitos, como funciona a avaliação do INSS e o que levar."
+    ],
+    "sections": [
+      {
+        "heading": "Quem é considerado pessoa com deficiência",
+        "paragraphs": [
+          "Para a lei, pessoa com deficiência é quem tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial que, junto com as barreiras do ambiente, pode dificultar a participação plena na sociedade em igualdade de condições.",
+          "Isso inclui situações que muita gente não associa ao benefício. A visão monocular, por exemplo, é classificada por lei como deficiência visual, e a pessoa com transtorno do espectro autista é considerada pessoa com deficiência para todos os efeitos legais. O grau, porém, sempre depende da avaliação."
+        ]
+      },
+      {
+        "heading": "Requisitos: por tempo de contribuição ou por idade",
+        "paragraphs": [
+          "Há duas formas de se aposentar. Na primeira, por tempo de contribuição, não existe idade mínima, e o tempo exigido diminui conforme o grau da deficiência. Na segunda, por idade, o grau não importa."
+        ],
+        "table": {
+          "caption": "Requisitos da Lei Complementar 142/2013",
+          "head": [
+            "Forma",
+            "Homem",
+            "Mulher"
+          ],
+          "rows": [
+            [
+              "Tempo de contribuição, deficiência grave",
+              "25 anos",
+              "20 anos"
+            ],
+            [
+              "Tempo de contribuição, deficiência moderada",
+              "29 anos",
+              "24 anos"
+            ],
+            [
+              "Tempo de contribuição, deficiência leve",
+              "33 anos",
+              "28 anos"
+            ],
+            [
+              "Idade, qualquer grau",
+              "60 anos e 15 de contribuição",
+              "55 anos e 15 de contribuição"
+            ]
+          ]
+        },
+        "note": "Na aposentadoria por idade, os 15 anos de contribuição precisam ter sido cumpridos na condição de pessoa com deficiência."
+      },
+      {
+        "heading": "Avaliação biopsicossocial: como o INSS define o grau",
+        "paragraphs": [
+          "O grau da deficiência é definido por uma avaliação feita por perito médico federal e por assistente social do INSS. Eles usam um instrumento baseado no Índice de Funcionalidade Brasileiro, que pontua atividades e participação em áreas como comunicação, mobilidade, cuidados pessoais, vida doméstica, trabalho e vida social.",
+          "A avaliação também fixa quando a deficiência começou e se o grau mudou ao longo do tempo. Essas datas definem quanto do seu tempo de contribuição conta com a redução."
+        ],
+        "bullets": [
+          "Leve laudos que descrevam as limitações do dia a dia, não só o CID.",
+          "Conte como a deficiência afeta o trabalho: adaptações, pausas, ajuda de colegas, tecnologias assistivas.",
+          "Leve documentos antigos que mostrem desde quando a condição existe."
+        ]
+      },
+      {
+        "heading": "Tempo com e sem deficiência: como fica a conta",
+        "paragraphs": [
+          "Muita gente tem parte da vida contributiva sem deficiência, ou com graus diferentes ao longo dos anos. Nesse caso, os períodos são ajustados proporcionalmente, com fatores de conversão previstos no regulamento, até chegar a um tempo único.",
+          "Também não é possível somar duas reduções sobre o mesmo período: se um intervalo já foi contado como tempo especial, ele não ganha, ao mesmo tempo, a redução da deficiência."
+        ]
+      },
+      {
+        "heading": "Como é calculado o valor",
+        "paragraphs": [
+          "Na aposentadoria por tempo de contribuição da pessoa com deficiência, o valor é de 100% do salário de benefício. Na aposentadoria por idade, é de 70% mais 1% para cada grupo de 12 contribuições, até 100%.",
+          "O fator previdenciário só é aplicado se aumentar o benefício. O salário de benefício é a média dos salários de contribuição; como a forma de calcular essa média mudou com a Reforma e ainda gera discussão, vale simular antes de pedir."
+        ]
+      },
+      {
+        "heading": "Documentos para o pedido",
+        "paragraphs": [
+          "O pedido é feito pelo Meu INSS, no serviço de aposentadoria da pessoa com deficiência. Depois, o INSS agenda a perícia médica e a avaliação social."
+        ],
+        "bullets": [
+          "Laudos médicos com diagnóstico, CID, data de início e descrição das limitações.",
+          "Exames, receitas e relatórios de terapias, como fisioterapia, fonoaudiologia, psicologia e terapia ocupacional.",
+          "Comprovantes de uso de órteses, próteses, cadeira de rodas, aparelho auditivo ou outras tecnologias assistivas.",
+          "Documentos escolares ou de trabalho que mostrem adaptações, como contrato pela cota de pessoas com deficiência.",
+          "Carteiras de trabalho, CNIS e comprovantes de contribuição."
+        ],
+        "see": "documentos-para-aposentadoria"
+      }
+    ],
+    "conclusion": "A aposentadoria da pessoa com deficiência reduz o tempo exigido conforme o grau e continua valendo depois da Reforma. O que decide o pedido é a avaliação biopsicossocial: quanto mais bem documentadas estiverem as limitações e as datas, mais fiel será o resultado.",
+    "questions": [
+      {
+        "question": "A Reforma da Previdência acabou com essa aposentadoria?",
+        "answer": "Não. A Emenda Constitucional 103/2019 manteve as regras da Lei Complementar 142/2013 até que uma nova lei trate do tema."
+      },
+      {
+        "question": "Preciso ter sido contratado pela cota de pessoas com deficiência?",
+        "answer": "Não. O contrato pela cota ajuda como prova, mas não é requisito. O que importa é a avaliação da deficiência e das datas."
+      },
+      {
+        "question": "Posso continuar trabalhando depois de aposentado?",
+        "answer": "Sim. A aposentadoria da pessoa com deficiência não impede o trabalho, ao contrário da aposentadoria por incapacidade permanente."
+      },
+      {
+        "question": "Visão monocular dá direito à aposentadoria com tempo reduzido?",
+        "answer": "Por lei, a visão monocular é deficiência visual. A redução depende de a avaliação do INSS reconhecer um grau — leve, moderado ou grave — e de quanto tempo de contribuição foi cumprido nessa condição."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lei Complementar 142/2013, arts. 2º a 10",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp142.htm"
+      },
+      {
+        "label": "Emenda Constitucional 103/2019, art. 22",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm"
+      },
+      {
+        "label": "Lei 13.146/2015 (Estatuto da Pessoa com Deficiência), art. 2º",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm"
+      },
+      {
+        "label": "Lei 14.126/2021 (visão monocular)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14126.htm"
+      }
+    ],
+    "related": [
+      "aposentadoria-por-incapacidade-permanente",
+      "pericia-do-inss",
+      "documentos-para-aposentadoria"
+    ]
+  },
+  {
+    "slug": "aposentadoria-do-professor",
+    "category": "Aposentadorias",
+    "title": "Aposentadoria do professor: idade, tempo de magistério e transição em 2026",
+    "seoTitle": "Aposentadoria do professor: regras em 2026",
+    "summary": "Professores da educação básica têm regras próprias no INSS. Veja a idade e o tempo exigidos, o que conta como magistério e os números de 2026 de cada transição.",
+    "keywords": [
+      "aposentadoria do professor",
+      "tempo de magistério",
+      "professor INSS 2026",
+      "regra de transição do professor",
+      "educação básica"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "No INSS, a aposentadoria do professor exige 25 anos de efetivo magistério na educação infantil, no ensino fundamental ou no médio e, para quem começou depois de 13/11/2019, 57 anos (mulher) ou 60 (homem). Quem já contribuía antes pode usar transições: em 2026, a regra de pontos pede 88 pontos (mulher) ou 98 (homem), com 25 ou 30 anos de magistério.",
+    "introduction": [
+      "A Constituição reconhece o desgaste do magistério na educação básica e, por isso, dá ao professor idade e tempo de contribuição menores. Mas a redução só vale para quem comprova tempo exclusivamente de magistério — e nem toda atividade dentro da escola conta.",
+      "Este guia trata das regras do INSS, que valem para professores de escolas particulares e de redes públicas sem regime próprio de previdência. Servidores com regime próprio seguem as regras do seu ente."
+    ],
+    "sections": [
+      {
+        "heading": "O que conta como tempo de magistério",
+        "paragraphs": [
+          "Conta o exercício de funções de magistério na educação infantil, no ensino fundamental e no ensino médio. Desde 2006, a lei inclui não só a sala de aula, mas também a direção de unidade escolar, a coordenação e o assessoramento pedagógico, quando exercidos por professor em escola de educação básica. O Supremo Tribunal Federal confirmou essa regra.",
+          "Não conta, para a regra do professor, o tempo no ensino superior nem em funções administrativas sem natureza pedagógica. Esses períodos entram como tempo comum."
+        ]
+      },
+      {
+        "heading": "Regra para quem começou a contribuir depois de 13/11/2019",
+        "paragraphs": [
+          "Para quem se filiou ao INSS depois da Reforma, a regra é única: idade mínima de 57 anos (mulher) ou 60 anos (homem) e 25 anos de contribuição exclusivamente em magistério na educação básica, para ambos os sexos.",
+          "O valor segue o cálculo geral: 60% da média de todos os salários, mais 2% por ano de contribuição acima de 15 anos (mulher) ou 20 anos (homem)."
+        ]
+      },
+      {
+        "heading": "Regras de transição para quem já contribuía",
+        "paragraphs": [
+          "Quem se filiou até 13/11/2019 pode usar três regras próprias do professor. Todas exigem tempo exclusivamente em magistério na educação básica."
+        ],
+        "table": {
+          "caption": "Transições do professor em 2026",
+          "head": [
+            "Regra",
+            "Mulher",
+            "Homem"
+          ],
+          "rows": [
+            [
+              "Pontos (idade + tempo)",
+              "88 pontos e 25 anos de magistério",
+              "98 pontos e 30 anos de magistério"
+            ],
+            [
+              "Idade mínima progressiva",
+              "54 anos e 6 meses, com 25 anos de magistério",
+              "59 anos e 6 meses, com 30 anos de magistério"
+            ],
+            [
+              "Pedágio de 100%",
+              "52 anos, 25 anos de magistério e mais o tempo que faltava em 13/11/2019",
+              "55 anos, 30 anos de magistério e mais o tempo que faltava em 13/11/2019"
+            ]
+          ]
+        },
+        "note": "Na regra de pontos, a pontuação sobe 1 ponto por ano até 92 (mulher) e 100 (homem). Na idade progressiva, a idade sobe seis meses por ano até 57 (mulher) e 60 (homem). No pedágio de 100%, o valor é de 100% da média.",
+        "see": "regras-de-transicao-aposentadoria"
+      },
+      {
+        "heading": "Quem misturou magistério com outras atividades",
+        "paragraphs": [
+          "A redução vale só para quem comprova o tempo mínimo exclusivamente em magistério. Quem deu aula por 20 anos e trabalhou 10 em outra área, por exemplo, não usa a regra do professor com os 30 anos somados: precisa das regras gerais, em que todo o tempo conta normalmente.",
+          "Também não existe conversão do tempo de magistério em tempo comum com acréscimo, como acontece com a atividade especial. Por isso, vale comparar as regras do professor com as regras gerais antes de decidir."
+        ]
+      },
+      {
+        "heading": "Como comprovar o magistério",
+        "paragraphs": [
+          "No CNIS, o vínculo nem sempre informa que a função era de magistério. Se o extrato não deixar isso claro, a declaração da escola é o documento que resolve."
+        ],
+        "bullets": [
+          "Carteira de trabalho com o cargo de professor e o nível de ensino.",
+          "Declaração da escola informando período, nível de ensino (infantil, fundamental ou médio) e funções exercidas.",
+          "Portarias ou atos de designação para direção, coordenação ou assessoramento pedagógico.",
+          "Contracheques e, se necessário, diários de classe ou registros da secretaria de educação.",
+          "Certidão de Tempo de Contribuição (CTC), se você deu aula em rede pública com regime próprio."
+        ],
+        "see": "documentos-para-aposentadoria"
+      },
+      {
+        "heading": "Escola pública e particular: dá para somar o tempo?",
+        "paragraphs": [
+          "Sim, pela contagem recíproca. O tempo em regime próprio de servidor público pode ser levado para o INSS com a Certidão de Tempo de Contribuição emitida pelo órgão. O mesmo período, porém, não pode ser usado nos dois regimes."
+        ]
+      }
+    ],
+    "conclusion": "A aposentadoria do professor exige magistério na educação básica, com 25 anos de contribuição nessa função e, para quem começou depois da Reforma, 57 ou 60 anos de idade. Quem já contribuía tem transições com números menores — em 2026, 88 ou 98 pontos. Antes de escolher, compare com as regras gerais, sobretudo se houve tempo fora da sala de aula.",
+    "questions": [
+      {
+        "question": "Professor universitário tem aposentadoria com tempo reduzido?",
+        "answer": "Não. Desde 1998, a redução vale apenas para o magistério na educação infantil, no ensino fundamental e no médio. O tempo no ensino superior conta como tempo comum."
+      },
+      {
+        "question": "Coordenação pedagógica conta como magistério?",
+        "answer": "Sim, quando exercida por professor em escola de educação básica. A lei inclui a direção de unidade escolar, a coordenação e o assessoramento pedagógico."
+      },
+      {
+        "question": "Sou professor concursado da prefeitura. Essas regras valem para mim?",
+        "answer": "Depende de o município ter regime próprio de previdência. Se tiver, valem as regras do regime próprio; se você contribui para o INSS, valem as regras deste guia."
+      },
+      {
+        "question": "Dar aula em curso livre ou preparatório conta como magistério?",
+        "answer": "Não para a regra do professor. A redução vale para a educação infantil, o ensino fundamental e o médio. Cursos livres, preparatórios e de idiomas contam como tempo comum."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Emenda Constitucional 103/2019, arts. 15, 16, 19 e 20",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm"
+      },
+      {
+        "label": "Lei 9.394/1996 (LDB), art. 67, § 2º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm"
+      },
+      {
+        "label": "Lei 11.301/2006 (funções de magistério)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11301.htm"
+      }
+    ],
+    "related": [
+      "regras-de-transicao-aposentadoria",
+      "aposentadoria-por-idade",
+      "documentos-para-aposentadoria"
+    ]
+  },
+  {
+    "slug": "aposentadoria-rural",
+    "category": "Aposentadorias",
+    "title": "Aposentadoria rural: idade, documentos e como provar o trabalho no campo",
+    "seoTitle": "Aposentadoria rural: requisitos e documentos",
+    "summary": "Mulheres com 55 anos e homens com 60 que trabalharam 15 anos no campo podem se aposentar. Veja quem é segurado especial, a autodeclaração e as provas aceitas.",
+    "keywords": [
+      "aposentadoria rural",
+      "segurado especial",
+      "autodeclaração rural",
+      "trabalhador rural INSS",
+      "aposentadoria híbrida"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "A aposentadoria rural por idade é concedida a mulheres com 55 anos e a homens com 60 que comprovem 15 anos de atividade rural, mesmo com intervalos. O agricultor familiar e o pescador artesanal, chamados de segurados especiais, não precisam ter pago carnê: precisam provar o trabalho com a autodeclaração e com documentos da época.",
+    "introduction": [
+      "Quem trabalhou na roça com a família, como meeiro, arrendatário ou pescador artesanal, tem uma aposentadoria com idade menor que a urbana. A Reforma de 2019 não mudou essas idades.",
+      "A dificuldade quase sempre está na prova. O trabalho rural raramente deixa carteira assinada, e o INSS não aceita só testemunhas. Este guia mostra o que serve como documento e como montar o pedido."
+    ],
+    "sections": [
+      {
+        "heading": "Quem tem direito à aposentadoria rural",
+        "paragraphs": [
+          "Têm idade reduzida os trabalhadores rurais em geral: o empregado rural com carteira assinada, o trabalhador eventual do campo e, principalmente, o segurado especial.",
+          "Segurado especial é quem produz em regime de economia familiar, sem empregados permanentes, em área de até quatro módulos fiscais: o pequeno produtor, o parceiro, o meeiro, o arrendatário, o pescador artesanal e o cônjuge e os filhos maiores de 16 anos que trabalham com a família. Ele contribui sobre a venda da produção, e não por carnê."
+        ]
+      },
+      {
+        "heading": "Requisitos da aposentadoria rural e da híbrida",
+        "paragraphs": [
+          "Os 15 anos de atividade rural podem ter intervalos, mas, em regra, o trabalho no campo precisa estar próximo da data em que você completa a idade ou faz o pedido. Quem saiu do campo há muitos anos costuma ter mais chance pela aposentadoria híbrida."
+        ],
+        "table": {
+          "caption": "Requisitos da aposentadoria rural e da híbrida",
+          "head": [
+            "Benefício",
+            "Mulher",
+            "Homem",
+            "Tempo exigido"
+          ],
+          "rows": [
+            [
+              "Aposentadoria rural por idade",
+              "55 anos",
+              "60 anos",
+              "15 anos de atividade rural"
+            ],
+            [
+              "Aposentadoria híbrida (rural + urbano)",
+              "62 anos",
+              "65 anos",
+              "15 anos somando campo e cidade"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Autodeclaração e cadastro do segurado especial",
+        "paragraphs": [
+          "Desde 2019, a prova do segurado especial começa pela autodeclaração: um formulário em que você informa os períodos, o local, o tipo de produção e quem trabalhava com você. O INSS confere essas informações com bases de dados do governo e com os documentos apresentados.",
+          "A declaração do sindicato deixou de ser a prova central. Os registros da agricultura familiar — a antiga Declaração de Aptidão ao Pronaf (DAP), que vem sendo substituída pelo Cadastro Nacional da Agricultura Familiar (CAF) — continuam sendo documentos importantes."
+        ]
+      },
+      {
+        "heading": "Documentos que servem como prova",
+        "paragraphs": [
+          "A lei traz uma lista de exemplos, mas aceita outros documentos. O importante é que sejam da época do trabalho e que liguem você, ou a sua família, à atividade rural."
+        ],
+        "bullets": [
+          "Contrato de arrendamento, parceria ou comodato rural.",
+          "Bloco de notas do produtor rural e notas fiscais de venda da produção.",
+          "DAP ou CAF e comprovantes de programas como o Pronaf.",
+          "Documentos do imóvel rural, como ITR e CCIR, ou licença de ocupação do Incra.",
+          "Certidões de casamento, de nascimento dos filhos ou de óbito que indiquem a profissão de lavrador ou agricultor.",
+          "Fichas de matrícula em escola rural, prontuários médicos ou cadastros com endereço na zona rural."
+        ],
+        "note": "Prova só com testemunhas não basta, segundo o Superior Tribunal de Justiça. As testemunhas completam o que os documentos começam a provar."
+      },
+      {
+        "heading": "Passo a passo para pedir",
+        "paragraphs": [
+          "Organizar os documentos por ano mostra onde estão os buracos antes que o INSS os encontre."
+        ],
+        "steps": [
+          "Separe os documentos por ano, do mais antigo ao mais recente, e identifique os anos sem nenhum papel.",
+          "Preencha a autodeclaração do segurado especial, com períodos e locais.",
+          "Confira o CNIS: trabalho urbano de até 120 dias por ano não tira a condição de segurado especial, mas precisa ser explicado.",
+          "Faça o pedido de aposentadoria por idade rural pelo Meu INSS, anexando tudo.",
+          "Se o INSS pedir, indique testemunhas para a justificação administrativa."
+        ],
+        "see": "documentos-para-aposentadoria"
+      },
+      {
+        "heading": "Quando o trabalho rural se mistura com o urbano",
+        "paragraphs": [
+          "Quem trabalhou no campo e depois na cidade pode usar a aposentadoria híbrida, que soma os dois tempos para cumprir os 15 anos, com a idade da aposentadoria urbana.",
+          "O Superior Tribunal de Justiça decidiu que o tempo rural pode ser somado mesmo que seja antigo, sem contribuições, e que a pessoa já estivesse na cidade quando completou a idade."
+        ],
+        "see": "aposentadoria-por-idade"
+      }
+    ],
+    "conclusion": "A aposentadoria rural exige 55 anos (mulher) ou 60 (homem) e 15 anos de atividade no campo, sem carnê para o segurado especial. A chave é a prova: autodeclaração bem preenchida e documentos da época, ano a ano. Para quem também trabalhou na cidade, a híbrida pode ser o caminho.",
+    "questions": [
+      {
+        "question": "Precisa pagar INSS para ter aposentadoria rural?",
+        "answer": "O segurado especial não precisa pagar carnê: a contribuição incide sobre a venda da produção. Precisa, sim, comprovar o trabalho rural. O empregado rural contribui como qualquer empregado, pelo desconto em folha."
+      },
+      {
+        "question": "O trabalho na roça quando criança conta?",
+        "answer": "A jurisprudência admite contar o trabalho rural a partir dos 12 anos em períodos anteriores a 1991, desde que comprovado com documentos e testemunhas."
+      },
+      {
+        "question": "Ter um emprego na cidade por alguns meses tira a condição de segurado especial?",
+        "answer": "Não necessariamente. A lei permite atividade remunerada de até 120 dias por ano sem perder a condição. Períodos maiores precisam ser analisados caso a caso."
+      },
+      {
+        "question": "Documentos em nome do marido ou dos pais servem?",
+        "answer": "Em regra, sim. Como o trabalho é em família, documentos em nome do cônjuge ou dos pais costumam ser aceitos como início de prova, desde que a pessoa fizesse parte do mesmo grupo familiar."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lei 8.213/1991, arts. 11, 48, 55 e 106",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+      },
+      {
+        "label": "Lei 13.846/2019 (autodeclaração do segurado especial)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13846.htm"
+      },
+      {
+        "label": "Meu INSS: pedido de aposentadoria rural",
+        "url": "https://meu.inss.gov.br/"
+      }
+    ],
+    "related": [
+      "aposentadoria-por-idade",
+      "documentos-para-aposentadoria",
+      "inss-negou-beneficio-recurso"
+    ]
+  },
+  {
+    "slug": "cnis-extrato-previdenciario",
+    "category": "Contribuições e CNIS",
+    "title": "CNIS: como consultar, entender os indicadores e corrigir o extrato do INSS",
+    "seoTitle": "CNIS: como consultar e corrigir o extrato",
+    "summary": "Passo a passo para baixar o CNIS no Meu INSS, entender siglas como PEXT e PREC-MENOR-MIN e pedir a correção de vínculos e salários antes da aposentadoria.",
+    "keywords": [
+      "CNIS",
+      "extrato previdenciário",
+      "extrato de contribuição",
+      "corrigir o CNIS",
+      "indicadores do CNIS"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "O CNIS é o extrato que o INSS usa para decidir a sua aposentadoria: mostra vínculos, salários e contribuições. Você baixa o PDF no Meu INSS, em “Extrato de Contribuição (CNIS)”. Se faltar um período ou um salário estiver errado, peça a correção com documentos da época — de preferência antes de pedir o benefício.",
+    "introduction": [
+      "Tudo o que o INSS sabe sobre a sua vida de trabalho está no Cadastro Nacional de Informações Sociais, o CNIS. Vínculo faltando, data errada ou salário a menor no extrato viram tempo a menos ou benefício menor.",
+      "A boa notícia é que o extrato pode ser corrigido. Este guia mostra como consultar, como ler as siglas e como pedir a correção."
+    ],
+    "sections": [
+      {
+        "heading": "O que é o CNIS e por que ele decide o seu benefício",
+        "paragraphs": [
+          "O CNIS reúne as informações enviadas por empresas e órgãos públicos ao longo dos anos, além das contribuições pagas por conta própria. Pela regulamentação, esses dados valem como prova de filiação, de tempo de contribuição e de salários.",
+          "Na prática, o INSS parte do que está no CNIS. O que não está lá precisa ser provado por você — e é muito mais simples fazer isso com calma, antes do pedido, do que correndo atrás de documentos durante uma exigência."
+        ]
+      },
+      {
+        "heading": "Como tirar o CNIS no Meu INSS",
+        "paragraphs": [
+          "Quem não tem acesso à internet pode pedir o extrato pelo telefone 135 ou numa agência do INSS."
+        ],
+        "steps": [
+          "Acesse meu.inss.gov.br ou o aplicativo Meu INSS e entre com a conta Gov.br.",
+          "Na busca de serviços, digite “extrato” e abra “Extrato de Contribuição (CNIS)”.",
+          "Ao baixar, escolha a opção que inclui as remunerações, além dos vínculos.",
+          "Salve o PDF e guarde a cópia com a data em que foi emitida."
+        ]
+      },
+      {
+        "heading": "Como ler o extrato e os indicadores",
+        "paragraphs": [
+          "Cada vínculo aparece com o nome do empregador, a data de início e a data de fim. Abaixo vêm as remunerações, mês a mês. Ao lado de alguns vínculos e meses aparecem siglas: são indicadores de pendência ou de alguma característica do registro.",
+          "O próprio PDF traz, no final, uma legenda com o significado de cada sigla. As mais comuns estão na tabela."
+        ],
+        "table": {
+          "caption": "Indicadores comuns no CNIS",
+          "head": [
+            "Sigla",
+            "O que indica",
+            "O que fazer"
+          ],
+          "rows": [
+            [
+              "PEXT",
+              "Vínculo com informação enviada fora do prazo",
+              "Comprovar o vínculo com documentos da época"
+            ],
+            [
+              "PREC-MENOR-MIN",
+              "Contribuição abaixo do salário mínimo",
+              "Complementar, agrupar meses ou usar a sobra de outro mês do mesmo ano"
+            ],
+            [
+              "IREC-LC123",
+              "Contribuição no plano simplificado (11% ou 5%)",
+              "Complementar, se quiser usar o tempo em regras que dependem de tempo de contribuição"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "O que conferir, item por item",
+        "paragraphs": [
+          "Faça a conferência com a carteira de trabalho aberta ao lado. Anote cada diferença com o período e o documento que a comprova."
+        ],
+        "bullets": [
+          "Se todos os empregos da carteira de trabalho aparecem.",
+          "Se as datas de entrada e saída batem com a carteira e com o termo de rescisão.",
+          "Se os salários de cada mês batem com os contracheques — meses zerados reduzem a média.",
+          "Se as contribuições pagas por carnê ou DAS estão todas lá, com o valor certo.",
+          "Se há períodos de serviço público, trabalho rural ou atividade especial que não aparecem no extrato."
+        ]
+      },
+      {
+        "heading": "Como pedir a correção",
+        "paragraphs": [
+          "A correção é pedida pelo Meu INSS, no serviço de atualização de vínculos e remunerações — procure por “vínculos” na busca de serviços. Anexe os documentos de cada período. Também é possível pedir o acerto no mesmo processo do benefício.",
+          "Para emprego com carteira, servem a própria carteira, a ficha de registro de empregado, o termo de rescisão, o extrato do FGTS e os contracheques. Para contribuição por conta própria, os comprovantes de pagamento. Quando a empresa não existe mais, documentos indiretos e testemunhas podem completar a prova."
+        ],
+        "see": "reclamatoria-trabalhista-cnis"
+      },
+      {
+        "heading": "Contribuições abaixo do mínimo depois da Reforma",
+        "paragraphs": [
+          "Desde a Reforma, o mês em que a contribuição total ficou abaixo do salário mínimo não conta como tempo de contribuição até ser ajustado. Isso é comum para quem tem trabalho intermitente ou de meio período.",
+          "Há três saídas: complementar o valor que faltou, usar o que sobrou acima do mínimo em outro mês ou agrupar contribuições de meses diferentes. O uso da sobra e o agrupamento só valem entre meses do mesmo ano."
+        ],
+        "see": "mei-autonomo-facultativo-contribuicao-inss"
+      }
+    ],
+    "conclusion": "O CNIS é a base de qualquer benefício do INSS. Baixe o extrato completo, confira vínculos e salários com a carteira de trabalho, preste atenção às siglas e peça a correção do que faltar. Feito antes do pedido, esse cuidado evita negativas e benefício calculado a menor.",
+    "questions": [
+      {
+        "question": "Meu empregador não recolheu o INSS. Perco esse tempo?",
+        "answer": "Não. Para o empregado, o recolhimento é obrigação da empresa. Comprovado o vínculo, o tempo e o salário devem ser considerados, mesmo que a empresa não tenha pago."
+      },
+      {
+        "question": "Trabalho sem carteira assinada pode entrar no CNIS?",
+        "answer": "Pode, desde que comprovado. É preciso início de prova material da época, como recibos ou documentos da empresa, que pode ser completado por testemunhas. Uma ação trabalhista também pode servir de prova."
+      },
+      {
+        "question": "O CNIS mostra o tempo de serviço público?",
+        "answer": "Nem sempre. O tempo em regime próprio de servidor entra no INSS pela Certidão de Tempo de Contribuição, emitida pelo órgão em que você trabalhou."
+      },
+      {
+        "question": "Quanto tempo leva a correção?",
+        "answer": "Depende da fila do INSS e da complexidade do caso. Por isso, vale pedir com antecedência, antes de completar os requisitos da aposentadoria."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Decreto 3.048/1999, art. 19",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
+      },
+      {
+        "label": "Lei 8.213/1991, art. 29-A",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+      },
+      {
+        "label": "Emenda Constitucional 103/2019, art. 29",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm"
+      },
+      {
+        "label": "Meu INSS: Extrato de Contribuição (CNIS)",
+        "url": "https://meu.inss.gov.br/"
+      }
+    ],
+    "related": [
+      "aposentadoria-por-idade",
+      "mei-autonomo-facultativo-contribuicao-inss",
+      "reclamatoria-trabalhista-cnis"
+    ]
+  },
+  {
+    "slug": "mei-autonomo-facultativo-contribuicao-inss",
+    "category": "Contribuições e CNIS",
+    "title": "MEI, autônomo e facultativo: 5%, 11% ou 20% e o que cada contribuição garante",
+    "seoTitle": "Contribuição ao INSS de MEI e autônomo",
+    "summary": "A alíquota que você paga ao INSS define quais aposentadorias ficam disponíveis. Compare 5%, 11% e 20%, veja quando complementar e evite contribuição perdida.",
+    "keywords": [
+      "contribuição ao INSS",
+      "MEI aposentadoria",
+      "plano simplificado 11%",
+      "contribuinte individual",
+      "segurado facultativo"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "Na contribuição ao INSS, quem paga 5% (MEI ou facultativo de baixa renda) ou 11% (plano simplificado) tem direito à aposentadoria por idade e aos demais benefícios, sempre de um salário mínimo. Esse tempo, porém, não conta nas regras que dependem de tempo de contribuição, a não ser que você complemente até 20%. Com 20%, todas as regras ficam disponíveis.",
+    "introduction": [
+      "Quem trabalha por conta própria escolhe quanto contribui. Essa escolha, feita muitas vezes sem informação, define quais aposentadorias ficam ao seu alcance e qual será o valor.",
+      "Este guia compara as alíquotas de 5%, 11% e 20%, explica o que o DAS do MEI cobre e mostra quando vale complementar contribuições antigas."
+    ],
+    "sections": [
+      {
+        "heading": "As alíquotas lado a lado",
+        "paragraphs": [
+          "São três percentuais, cada um com regras próprias. A diferença principal está em duas perguntas: o tempo conta nas regras de tempo de contribuição? O benefício pode passar do salário mínimo?"
+        ],
+        "table": {
+          "caption": "Alíquotas de quem contribui por conta própria",
+          "head": [
+            "Alíquota",
+            "Quem pode usar",
+            "Base",
+            "Conta nas regras de tempo de contribuição?"
+          ],
+          "rows": [
+            [
+              "20%",
+              "Autônomo (contribuinte individual) e facultativo",
+              "Do salário mínimo ao teto",
+              "Sim"
+            ],
+            [
+              "11%",
+              "Autônomo sem vínculo com empresa e facultativo",
+              "Salário mínimo",
+              "Só com complementação de 9%"
+            ],
+            [
+              "5% (MEI)",
+              "Microempreendedor individual, dentro do DAS",
+              "Salário mínimo",
+              "Só com complementação de 15%"
+            ],
+            [
+              "5% (baixa renda)",
+              "Facultativo sem renda própria, de família inscrita no CadÚnico",
+              "Salário mínimo",
+              "Só com complementação de 15%"
+            ]
+          ]
+        },
+        "note": "Se você presta serviço para empresas, a empresa desconta 11% do valor pago e recolhe a parte dela. Isso não é o plano simplificado: esse tempo conta normalmente."
+      },
+      {
+        "heading": "O que o DAS do MEI cobre",
+        "paragraphs": [
+          "O DAS mensal do MEI já inclui a contribuição ao INSS de 5% sobre o salário mínimo. Com ele em dia, você tem direito a aposentadoria por idade, benefícios por incapacidade e salário-maternidade, e a sua família, a pensão por morte e o auxílio-reclusão.",
+          "Esse tempo não serve para as regras de transição que exigem 30 ou 35 anos de contribuição, nem eleva o benefício acima do salário mínimo. Para usá-lo nessas regras, é preciso pagar a complementação de 15% sobre o salário mínimo de cada mês, com juros se for em atraso.",
+          "Um ponto de atenção: o DAS pago com atraso só passa a contar depois do pagamento, e meses atrasados podem não valer como carência."
+        ]
+      },
+      {
+        "heading": "Autônomo: 20% ou 11%",
+        "paragraphs": [
+          "O contribuinte individual que trabalha por conta própria pode pagar 20% sobre o que ganha, entre o salário mínimo e o teto, ou 11% sobre o salário mínimo. Com 20% sobre valores maiores, a média sobe e o benefício pode passar do mínimo.",
+          "A guia vence no dia 15 do mês seguinte ao trabalhado. Pagamentos em atraso têm juros e multa, e as contribuições atrasadas anteriores ao primeiro pagamento em dia não contam como carência. Para pagar períodos muito antigos, o INSS exige prova de que você trabalhava na época."
+        ]
+      },
+      {
+        "heading": "Facultativo: quem não trabalha também pode contribuir",
+        "paragraphs": [
+          "Estudantes, desempregados, donas e donos de casa e outras pessoas sem atividade remunerada podem contribuir como facultativos, a partir dos 16 anos, com 20% ou 11%.",
+          "A filiação como facultativo só vale a partir da inscrição e do primeiro pagamento: não é possível pagar meses anteriores à inscrição. E quem tem atividade remunerada não pode ser facultativo — deve contribuir na categoria do seu trabalho."
+        ],
+        "see": "dona-de-casa-baixa-renda-inss"
+      },
+      {
+        "heading": "Quando vale complementar",
+        "paragraphs": [
+          "A complementação transforma meses pagos a 5% ou 11% em meses de 20%. Costuma valer a pena quando esses meses fazem diferença para cumprir uma regra de transição mais cedo — e o custo é conhecido: 9% ou 15% do salário mínimo de cada mês, mais juros."
+        ],
+        "steps": [
+          "No CNIS, localize os meses com o indicador IREC-LC123, que marca contribuições no plano simplificado.",
+          "Veja em quais regras de transição você está perto de cumprir o tempo.",
+          "Simule a data e o valor com e sem a complementação.",
+          "Se compensar, gere a guia de complementação no sistema da Receita Federal (SAL) ou com o apoio do INSS.",
+          "Depois do pagamento, confira se o CNIS foi atualizado."
+        ],
+        "see": "regras-de-transicao-aposentadoria"
+      },
+      {
+        "heading": "Erros comuns que fazem a contribuição não valer",
+        "paragraphs": [
+          "Boa parte das contribuições perdidas vem de detalhes no pagamento, que só aparecem anos depois, no pedido do benefício."
+        ],
+        "bullets": [
+          "Pagar abaixo do salário mínimo: o mês não conta até ser ajustado.",
+          "Usar o código de pagamento de outra categoria ou de outro plano.",
+          "Pagar como facultativo enquanto trabalha com remuneração.",
+          "Pagar como facultativo de baixa renda sem cumprir os requisitos do CadÚnico.",
+          "Deixar DAS ou guias atrasados por muito tempo e perder a qualidade de segurado."
+        ]
+      }
+    ],
+    "conclusion": "Contribuir com 5% ou 11% garante a aposentadoria por idade de um salário mínimo e os demais benefícios, mas deixa de fora as regras que dependem de tempo de contribuição. Com 20%, todas as regras ficam abertas e o valor pode ser maior. Se você já pagou a menor, a complementação pode corrigir — vale fazer a conta antes.",
+    "questions": [
+      {
+        "question": "O MEI pode se aposentar com mais de um salário mínimo?",
+        "answer": "Só com o DAS, não: o benefício do MEI fica em um salário mínimo. Para passar disso, é preciso ter outras contribuições acima do mínimo, como um emprego com carteira assinada."
+      },
+      {
+        "question": "Posso mudar de 11% para 20%?",
+        "answer": "Sim. Você pode passar a pagar 20% a qualquer momento, e os meses antigos pagos a 11% podem ser complementados com a diferença de 9%, mais juros."
+      },
+      {
+        "question": "Desempregado pode contribuir para não perder a qualidade de segurado?",
+        "answer": "Sim, como facultativo. A contribuição mantém a proteção do INSS e conta como tempo de contribuição, conforme a alíquota escolhida."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lei 8.212/1991, art. 21",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm"
+      },
+      {
+        "label": "Lei Complementar 123/2006, art. 18-A (MEI)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm"
+      },
+      {
+        "label": "Lei 8.213/1991, art. 27",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+      },
+      {
+        "label": "Decreto 3.048/1999, art. 11 (segurado facultativo)",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
+      }
+    ],
+    "related": [
+      "cnis-extrato-previdenciario",
+      "dona-de-casa-baixa-renda-inss",
+      "regras-de-transicao-aposentadoria"
+    ]
+  },
+  {
+    "slug": "dona-de-casa-baixa-renda-inss",
+    "category": "Contribuições e CNIS",
+    "title": "Dona de casa de baixa renda: como contribuir com 5% e ter a contribuição validada",
+    "seoTitle": "Dona de casa baixa renda: contribuição de 5%",
+    "summary": "Quem cuida da casa sem renda própria pode contribuir com 5% do salário mínimo. Veja os requisitos do CadÚnico, a validação do INSS e o que fazer se ela falhar.",
+    "keywords": [
+      "dona de casa",
+      "facultativo baixa renda",
+      "contribuição de 5%",
+      "CadÚnico INSS",
+      "validação do INSS"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "A dona de casa (ou o dono de casa) de baixa renda pode contribuir com 5% do salário mínimo se não tiver renda própria, cuidar só da casa da família e fizer parte de família inscrita no CadÚnico com renda de até dois salários mínimos. O cadastro precisa estar atualizado nos últimos dois anos. Sem validação do INSS, os meses só contam depois de complementados.",
+    "introduction": [
+      "O trabalho de quem cuida da casa e da família não tem salário, mas pode ter a proteção do INSS. A contribuição de 5%, a menor de todas, foi criada exatamente para isso.",
+      "O problema é que muitas contribuições de 5% acabam não validadas, e a pessoa só descobre na hora de pedir o benefício. Este guia mostra os requisitos, como acompanhar a validação e o que fazer quando ela não acontece."
+    ],
+    "sections": [
+      {
+        "heading": "Quem pode contribuir como facultativo de baixa renda",
+        "paragraphs": [
+          "Os requisitos são cumulativos: todos precisam estar presentes em cada mês pago."
+        ],
+        "bullets": [
+          "Não ter renda própria de nenhum tipo, como salário, aluguel ou trabalho informal.",
+          "Dedicar-se exclusivamente ao trabalho doméstico na própria residência.",
+          "Pertencer a família inscrita no CadÚnico com renda mensal de até dois salários mínimos.",
+          "Manter o CadÚnico atualizado nos últimos dois anos."
+        ],
+        "note": "Receber Bolsa Família, por si só, não impede a contribuição de 5%."
+      },
+      {
+        "heading": "Quanto pagar e como",
+        "paragraphs": [
+          "A contribuição é de 5% do salário mínimo vigente, paga mês a mês por guia da Previdência Social (GPS), com vencimento no dia 15 do mês seguinte.",
+          "Antes do primeiro pagamento, é preciso se inscrever no INSS como segurada facultativa — o que pode ser feito pelo telefone 135 ou pelo Meu INSS — e estar com o CadÚnico em dia no CRAS da sua cidade.",
+          "Se parar de pagar, a segurada facultativa mantém a proteção do INSS por seis meses. Depois disso, perde a qualidade de segurada e precisa voltar a contribuir para recuperar a cobertura."
+        ]
+      },
+      {
+        "heading": "Como funciona a validação do INSS",
+        "paragraphs": [
+          "Depois do pagamento, o INSS cruza os seus dados com o CadÚnico para confirmar a renda da família, a data da última atualização e a ausência de renda própria. Enquanto isso não acontece, o CNIS mostra a contribuição com uma pendência.",
+          "As causas mais comuns de invalidação são o CadÚnico desatualizado há mais de dois anos, a renda familiar acima do limite, o registro de algum trabalho ou renda própria no período e a inscrição como MEI."
+        ]
+      },
+      {
+        "heading": "O que fazer se a contribuição não for validada",
+        "paragraphs": [
+          "Pela lei, a complementação pode ser exigida a qualquer tempo — se ela não for feita, o benefício pode ser negado. Por isso, vale resolver as pendências antes de precisar do INSS."
+        ],
+        "steps": [
+          "Consulte o CNIS e veja quais meses estão com pendência.",
+          "Se a família cumpria os requisitos naqueles meses, atualize o CadÚnico no CRAS e peça a revalidação ao INSS.",
+          "Se não cumpria, a saída é complementar: pagar a diferença para 11% (mais 6%) ou para 20% (mais 15%), com juros.",
+          "Guarde os comprovantes e confira se o CNIS foi atualizado."
+        ],
+        "see": "cnis-extrato-previdenciario"
+      },
+      {
+        "heading": "Quais benefícios a contribuição de 5% garante",
+        "paragraphs": [
+          "Ficam de fora as regras de transição que dependem de tempo de contribuição, a não ser que os meses sejam complementados até 20%. O valor dos benefícios é de um salário mínimo."
+        ],
+        "bullets": [
+          "Aposentadoria por idade, aos 62 anos (mulher) ou 65 (homem), com 15 anos de contribuição — 20 anos para homens que começaram a contribuir depois de 13/11/2019.",
+          "Auxílio por incapacidade temporária e aposentadoria por incapacidade permanente.",
+          "Salário-maternidade, depois de 10 contribuições.",
+          "Pensão por morte e auxílio-reclusão para os dependentes."
+        ],
+        "see": "aposentadoria-por-idade"
+      },
+      {
+        "heading": "Passo a passo para começar",
+        "paragraphs": [
+          "Começar certo evita o problema mais comum, que é descobrir anos depois que os pagamentos não foram aceitos."
+        ],
+        "steps": [
+          "Procure o CRAS para fazer ou atualizar o CadÚnico da família.",
+          "Inscreva-se no INSS como segurada facultativa, pelo 135 ou pelo Meu INSS.",
+          "Gere a guia com o código do facultativo de baixa renda e pague até o dia 15 do mês seguinte.",
+          "A cada dois anos, atualize o CadÚnico, mesmo que nada tenha mudado.",
+          "Confira o CNIS algumas vezes por ano para ver se os pagamentos foram validados."
+        ],
+        "see": "mei-autonomo-facultativo-contribuicao-inss"
+      }
+    ],
+    "conclusion": "A contribuição de 5% dá a proteção do INSS a quem cuida da casa sem renda própria, desde que a família esteja no CadÚnico, com renda de até dois salários mínimos e cadastro atualizado. Acompanhe a validação no CNIS e resolva as pendências cedo: complementar depois custa mais.",
+    "questions": [
+      {
+        "question": "Homem pode contribuir como dono de casa de baixa renda?",
+        "answer": "Sim. A regra vale para qualquer pessoa que se dedique só ao trabalho doméstico na própria casa e cumpra os requisitos de renda e do CadÚnico."
+      },
+      {
+        "question": "Posso pagar meses atrasados?",
+        "answer": "Como facultativa, você não pode pagar meses anteriores à sua inscrição. Pagar em dia é o mais seguro; meses recentes em atraso têm limites e podem não valer como carência."
+      },
+      {
+        "question": "Fiz bicos em alguns meses. As contribuições de 5% continuam valendo?",
+        "answer": "Os meses em que houve renda própria tendem a não ser validados. Para aproveitá-los, é preciso complementar a contribuição."
+      },
+      {
+        "question": "Quem contribui com 5% tem direito a auxílio por incapacidade?",
+        "answer": "Sim, desde que tenha 12 contribuições validadas e esteja com a qualidade de segurada. Em acidentes e nas doenças graves listadas em lei, a carência é dispensada."
+      },
+      {
+        "question": "Quanto vou receber de aposentadoria contribuindo com 5%?",
+        "answer": "Um salário mínimo. A contribuição de 5% incide sobre o salário mínimo, e o benefício segue esse valor."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lei 8.212/1991, art. 21, §§ 2º a 5º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm"
+      },
+      {
+        "label": "Decreto 3.048/1999, art. 11 (segurado facultativo)",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
+      },
+      {
+        "label": "Cadastro Único (CadÚnico)",
+        "url": "https://www.gov.br/mds/pt-br/acoes-e-programas/cadastro-unico"
+      },
+      {
+        "label": "Meu INSS: inscrição e extrato CNIS",
+        "url": "https://meu.inss.gov.br/"
+      }
+    ],
+    "related": [
+      "mei-autonomo-facultativo-contribuicao-inss",
+      "cnis-extrato-previdenciario",
+      "aposentadoria-por-idade"
+    ]
+  },
+  {
+    "slug": "reclamatoria-trabalhista-cnis",
+    "category": "Contribuições e CNIS",
+    "title": "Ação trabalhista e INSS: quando o vínculo reconhecido entra no CNIS",
+    "seoTitle": "Ação trabalhista conta para aposentadoria?",
+    "summary": "Ganhou uma reclamatória que reconheceu vínculo ou salário? Veja quando a decisão vale no INSS, por que acordos sem prova são recusados e como pedir a inclusão.",
+    "keywords": [
+      "ação trabalhista",
+      "reclamatória trabalhista INSS",
+      "sentença trabalhista e aposentadoria",
+      "vínculo reconhecido",
+      "CNIS"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "A decisão de uma ação trabalhista pode levar vínculo ou salários ao CNIS, mas o INSS não é obrigado a aceitá-la sozinha. Ela vale como início de prova quando o processo teve elementos da época, como documentos e testemunhas. Acordos homologados sem nenhuma prova costumam ser recusados. A inclusão é pedida no Meu INSS, com a cópia do processo.",
+    "introduction": [
+      "Muita gente só descobre que um emprego nunca foi registrado quando vai pedir a aposentadoria. Outras pessoas ganharam uma reclamatória trabalhista anos atrás e acham que o tempo já está no INSS. Nem sempre está.",
+      "Este guia explica quando a decisão trabalhista vale para o INSS, quais documentos do processo fazem diferença e como pedir a inclusão no CNIS."
+    ],
+    "sections": [
+      {
+        "heading": "Por que a decisão trabalhista não entra sozinha no CNIS",
+        "paragraphs": [
+          "O INSS não é parte na ação entre trabalhador e empresa. Por isso, a decisão da Justiça do Trabalho não obriga o INSS automaticamente: ela funciona como prova, que o INSS analisa junto com os outros documentos.",
+          "A lei exige, para provar tempo de serviço, um início de prova material contemporâneo aos fatos — um documento da época — e não aceita prova feita só com testemunhas."
+        ]
+      },
+      {
+        "heading": "Quando a sentença vale como prova",
+        "paragraphs": [
+          "O Superior Tribunal de Justiça definiu que a sentença trabalhista, inclusive a que apenas homologa um acordo, e a anotação na carteira feita por causa dela valem como início de prova material quando o processo tem elementos da época que mostrem o trabalho e o período.",
+          "Na prática, pesa muito como o processo foi conduzido. Uma ação com documentos, depoimentos e perícia tem força. Um acordo fechado na primeira audiência, sem nenhuma prova e muitos anos depois da saída, costuma ser recusado."
+        ],
+        "bullets": [
+          "Ajuda: ação proposta logo depois da saída da empresa.",
+          "Ajuda: documentos da época juntados ao processo, como crachá, e-mails, recibos e fotos.",
+          "Ajuda: depoimentos de testemunhas colhidos em audiência.",
+          "Enfraquece: acordo sem prova, feito só para anotar a carteira."
+        ]
+      },
+      {
+        "heading": "Vínculo reconhecido ou diferenças de salário",
+        "paragraphs": [
+          "Quando a ação reconhece um vínculo inteiro, o resultado pode somar tempo de contribuição e carência. Quando reconhece só diferenças de salário, como horas extras ou equiparação salarial, o efeito é no valor: os salários de contribuição daqueles meses aumentam, e a média também.",
+          "Nos dois casos, ajuda muito se as contribuições previdenciárias tiverem sido recolhidas no próprio processo trabalhista. As empresas também passaram a informar resultados de processos trabalhistas pelo eSocial, o que pode levar os dados ao CNIS — vale conferir o extrato."
+        ]
+      },
+      {
+        "heading": "Documentos do processo para levar ao INSS",
+        "paragraphs": [
+          "O ideal é a cópia integral do processo, que pode ser baixada no sistema do tribunal. Junte também os documentos que você tiver em casa sobre o período."
+        ],
+        "bullets": [
+          "Petição inicial e contestação.",
+          "Atas de audiência com os depoimentos.",
+          "Provas juntadas, como documentos, fotos e perícias.",
+          "Sentença ou acordo homologado e certidão de trânsito em julgado.",
+          "Cálculos de liquidação e guias de recolhimento das contribuições ao INSS.",
+          "Carteira de trabalho com a anotação feita por ordem judicial."
+        ]
+      },
+      {
+        "heading": "Como pedir a inclusão no CNIS",
+        "paragraphs": [
+          "O pedido pode ser feito antes da aposentadoria ou junto com ela. Fazer antes dá tempo de completar a prova sem pressa."
+        ],
+        "steps": [
+          "Baixe o CNIS e veja o que falta: o vínculo inteiro, parte dele ou os salários.",
+          "No Meu INSS, procure o serviço de atualização de vínculos e remunerações e anexe a cópia do processo.",
+          "Se o INSS considerar a prova insuficiente, peça a justificação administrativa, em que as testemunhas são ouvidas pelo próprio INSS.",
+          "Acompanhe a análise e responda às exigências no prazo.",
+          "Se o pedido for negado, cabe recurso em 30 dias ou ação na Justiça Federal."
+        ],
+        "see": "inss-negou-beneficio-recurso"
+      },
+      {
+        "heading": "E se a ação trabalhista nunca foi proposta?",
+        "paragraphs": [
+          "A ação para cobrar direitos trabalhistas tem prazo: dois anos depois da saída da empresa, alcançando os últimos cinco anos. Mas a própria CLT diz que esse prazo não se aplica às ações que pedem anotação na carteira para servir de prova perante a Previdência.",
+          "Além disso, o vínculo pode ser discutido diretamente no INSS ou na Justiça Federal, com documentos da época e testemunhas."
+        ],
+        "see": "cnis-extrato-previdenciario"
+      }
+    ],
+    "conclusion": "Uma ação trabalhista pode, sim, levar tempo e salários ao CNIS, mas não automaticamente. O que dá força à decisão perante o INSS são as provas da época dentro do processo. Reúna a cópia integral, confira o extrato e peça a inclusão antes de pedir o benefício.",
+    "questions": [
+      {
+        "question": "Acordo na Justiça do Trabalho garante o tempo no INSS?",
+        "answer": "Não. O acordo homologado vale como início de prova apenas se o processo tiver elementos da época que mostrem o trabalho. Sem isso, o INSS costuma recusar."
+      },
+      {
+        "question": "A perícia de insalubridade do processo trabalhista prova tempo especial?",
+        "answer": "Ajuda, mas não substitui o PPP. Os critérios trabalhistas e previdenciários são diferentes; a perícia pode reforçar o pedido, sobretudo quando a empresa não fornece o PPP."
+      },
+      {
+        "question": "Preciso de advogado para pedir a inclusão no INSS?",
+        "answer": "Não é obrigatório. O pedido pode ser feito pelo próprio trabalhador no Meu INSS. A orientação técnica ajuda a escolher os documentos e a responder às exigências."
+      },
+      {
+        "question": "A empresa recolheu o INSS no processo. Ainda preciso pedir a inclusão?",
+        "answer": "Confira o CNIS. Se o vínculo e os salários já aparecem, não. Se não aparecem, peça a atualização com as guias de recolhimento e a cópia do processo."
+      }
+    ],
+    "sources": [
+      {
+        "label": "STJ, Tema 1188 (sentença trabalhista como início de prova material)",
+        "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1188&cod_tema_final=1188"
+      },
+      {
+        "label": "Lei 8.213/1991, arts. 55, § 3º, e 108",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+      },
+      {
+        "label": "CLT, art. 11, § 1º",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm"
+      },
+      {
+        "label": "Decreto 3.048/1999, art. 19",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
+      }
+    ],
+    "related": [
+      "cnis-extrato-previdenciario",
+      "inss-negou-beneficio-recurso",
+      "documentos-para-aposentadoria"
+    ]
+  },
+  {
+    "slug": "pericia-do-inss",
+    "category": "Incapacidade e acidente",
+    "title": "Perícia do INSS: o que levar, como funciona e o que fazer se for negada",
+    "seoTitle": "Perícia do INSS: como se preparar",
+    "summary": "Guia da perícia médica do INSS: documentos que fazem diferença, como descrever suas limitações, o Atestmed, a prorrogação e o recurso em caso de negativa.",
+    "keywords": [
+      "perícia do INSS",
+      "perícia médica",
+      "auxílio por incapacidade temporária",
+      "Atestmed",
+      "prorrogação do benefício"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "Na perícia do INSS, um perito médico federal avalia se a doença ou lesão impede você de trabalhar. Leve documento com foto e laudos recentes com diagnóstico, data de início e limitações, além de exames e receitas. Se o benefício for negado, você tem 30 dias para recorrer; se já recebe, peça a prorrogação nos 15 dias antes da data de fim.",
+    "introduction": [
+      "A perícia médica é o momento que decide os benefícios por incapacidade. Ela costuma ser rápida, e o perito forma a opinião com base no que você leva e no que consegue explicar.",
+      "Este guia mostra o que levar, como descrever as limitações de forma objetiva e quais caminhos existem se o resultado não for o esperado."
+    ],
+    "sections": [
+      {
+        "heading": "Para que serve a perícia médica",
+        "paragraphs": [
+          "A perícia avalia a capacidade de trabalho. Ela é exigida no auxílio por incapacidade temporária (o antigo auxílio-doença), na aposentadoria por incapacidade permanente e no auxílio-acidente, e também faz parte da avaliação da pessoa com deficiência.",
+          "No benefício temporário, a pergunta é se você consegue exercer a sua atividade habitual — não qualquer trabalho. Por isso, explicar bem o que o seu trabalho exige é tão importante quanto mostrar os exames."
+        ]
+      },
+      {
+        "heading": "Requisitos do auxílio por incapacidade temporária",
+        "paragraphs": [
+          "O período de graça é o tempo em que a pessoa mantém a proteção do INSS mesmo sem contribuir: em regra, 12 meses depois da última contribuição, podendo ser maior em alguns casos."
+        ],
+        "bullets": [
+          "Qualidade de segurado: estar contribuindo ou dentro do período de graça.",
+          "Carência de 12 contribuições, dispensada em acidente de qualquer natureza, em doença profissional ou do trabalho e nas doenças graves listadas em lei.",
+          "Incapacidade por mais de 15 dias. Para o empregado, os primeiros 15 dias são pagos pela empresa."
+        ]
+      },
+      {
+        "heading": "Atestmed: análise sem perícia presencial",
+        "paragraphs": [
+          "Em muitos casos, o INSS permite pedir o benefício temporário apenas com a análise do atestado médico, enviado pelo Meu INSS, sem perícia presencial. É o Atestmed, que vale para afastamentos dentro do prazo máximo definido pelo INSS.",
+          "O atestado precisa ser legível e trazer nome completo, data de emissão, diagnóstico ou CID, data de início e tempo estimado de afastamento, além da assinatura e do registro do médico no conselho."
+        ]
+      },
+      {
+        "heading": "O que levar no dia da perícia",
+        "paragraphs": [
+          "Organize tudo em ordem cronológica, do mais antigo ao mais recente. Chegue com antecedência e leve cópias, além dos originais."
+        ],
+        "bullets": [
+          "Documento oficial com foto.",
+          "Laudos e relatórios médicos recentes, com diagnóstico, CID, data de início da doença, tratamento e limitações.",
+          "Exames de imagem e de laboratório, com os laudos.",
+          "Receitas e comprovantes de tratamento, como sessões de fisioterapia ou internações.",
+          "Documentos que descrevam o seu trabalho, como a carteira de trabalho ou uma declaração da empresa."
+        ]
+      },
+      {
+        "heading": "Como descrever as suas limitações",
+        "paragraphs": [
+          "Seja concreto. Em vez de dizer só que sente dor, explique o que deixou de conseguir fazer: ficar em pé por mais de 30 minutos, carregar peso, digitar, dirigir, concentrar-se.",
+          "Relacione as limitações às tarefas do seu trabalho e conte os efeitos do tratamento, como a sonolência causada por remédios. Não exagere nem minimize: a coerência entre o relato, os laudos e o exame clínico é o que dá credibilidade."
+        ]
+      },
+      {
+        "heading": "Prorrogação: quando o benefício está acabando",
+        "paragraphs": [
+          "O benefício temporário tem data para acabar, chamada de data de cessação. Se você ainda não tiver condições de voltar ao trabalho, peça a prorrogação pelo Meu INSS ou pelo 135 nos 15 dias anteriores a essa data e leve laudos atualizados para a nova perícia."
+        ]
+      },
+      {
+        "heading": "Se o resultado for negativo",
+        "paragraphs": [
+          "A decisão aparece no Meu INSS. Se o benefício for negado, você tem 30 dias, a partir da ciência, para recorrer ao Conselho de Recursos da Previdência Social, juntando documentos novos se tiver. Outra opção é fazer um novo pedido quando houver fato novo, como piora ou novo laudo.",
+          "Também é possível levar o caso à Justiça Federal, onde um perito nomeado pelo juiz faz uma nova avaliação. Se você é empregado e recebeu alta, procure a empresa logo: a falta de retorno pode gerar outros problemas."
+        ],
+        "see": "limbo-previdenciario"
+      }
+    ],
+    "conclusion": "A perícia do INSS avalia a sua capacidade para o trabalho, não só o diagnóstico. Leve laudos recentes e completos, explique de forma concreta o que você não consegue fazer e acompanhe as datas: 30 dias para recorrer e 15 dias antes da cessação para pedir a prorrogação.",
+    "questions": [
+      {
+        "question": "Faltei à perícia. E agora?",
+        "answer": "Se houve um motivo, remarque o quanto antes pelo Meu INSS ou pelo 135 e guarde um comprovante. A falta sem justificativa pode levar ao indeferimento do pedido ou à suspensão do benefício."
+      },
+      {
+        "question": "O laudo do meu médico vale mais que a perícia?",
+        "answer": "A decisão no INSS é do perito, mas um bom laudo pesa. Laudos que descrevem limitações funcionais, tratamento e prognóstico ajudam mais do que atestados curtos."
+      },
+      {
+        "question": "Quem pode receber o benefício sem cumprir carência?",
+        "answer": "Quem sofreu acidente de qualquer natureza, quem tem doença profissional ou do trabalho e quem tem uma das doenças graves listadas em lei, como câncer, cardiopatia grave e doença de Parkinson, entre outras."
+      },
+      {
+        "question": "Posso trabalhar enquanto recebo o benefício por incapacidade?",
+        "answer": "Não na atividade da qual você foi afastado. Quem volta a exercer atividade que garanta o seu sustento pode ter o benefício cancelado a partir do retorno."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lei 8.213/1991, arts. 15, 26, 59 a 63 e 151",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+      },
+      {
+        "label": "Decreto 3.048/1999 (perícia e recurso)",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
+      },
+      {
+        "label": "Meu INSS: benefício por incapacidade",
+        "url": "https://meu.inss.gov.br/"
+      }
+    ],
+    "related": [
+      "aposentadoria-por-incapacidade-permanente",
+      "auxilio-acidente",
+      "limbo-previdenciario"
+    ]
+  },
+  {
+    "slug": "aposentadoria-por-incapacidade-permanente",
+    "category": "Incapacidade e acidente",
+    "title": "Aposentadoria por incapacidade permanente: requisitos, valor e revisões",
+    "seoTitle": "Aposentadoria por incapacidade permanente",
+    "summary": "Quando a doença ou lesão impede qualquer trabalho de forma definitiva. Veja a carência e suas exceções, o cálculo do valor, o adicional de 25% e as revisões.",
+    "keywords": [
+      "aposentadoria por incapacidade permanente",
+      "aposentadoria por invalidez",
+      "adicional de 25%",
+      "carência",
+      "doenças graves INSS"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "A aposentadoria por incapacidade permanente, antiga aposentadoria por invalidez, é para quem a perícia considera incapaz para qualquer trabalho, sem chance de reabilitação. Em regra exige 12 contribuições, dispensadas em acidentes e nas doenças graves listadas em lei. O valor é de 60% da média mais 2% por ano acima de 20 anos de contribuição (15 para mulheres), ou de 100% se a causa for acidente de trabalho.",
+    "introduction": [
+      "Quando uma doença ou um acidente tira de vez a capacidade de trabalhar, a aposentadoria por incapacidade permanente substitui a renda. Ela costuma vir depois de um período de auxílio por incapacidade temporária, mas pode ser concedida diretamente.",
+      "A Reforma de 2019 mudou o nome do benefício e, principalmente, o cálculo. Este guia explica quem tem direito, como o valor é definido e o que acontece depois da concessão."
+    ],
+    "sections": [
+      {
+        "heading": "Quando a incapacidade é considerada permanente",
+        "paragraphs": [
+          "O benefício exige incapacidade total — para qualquer atividade, não só para a sua — e sem perspectiva de reabilitação para outra função. É diferente do benefício temporário, que olha apenas para a atividade habitual.",
+          "Na Justiça, os juízes costumam considerar também a idade, a escolaridade e a realidade social da pessoa. Um trabalhador braçal de 58 anos e com pouca escolaridade, por exemplo, pode ser considerado sem condições reais de reabilitação mesmo com limitação parcial.",
+          "Quando a perícia entende que a pessoa pode aprender outra função, o caminho não é a aposentadoria: o INSS a encaminha à reabilitação profissional, e o benefício temporário continua até o fim do programa."
+        ]
+      },
+      {
+        "heading": "Requisitos",
+        "paragraphs": [
+          "Os requisitos precisam estar presentes juntos, e a data em que a incapacidade começou é decisiva para conferir os dois primeiros."
+        ],
+        "bullets": [
+          "Qualidade de segurado na data em que a incapacidade começou.",
+          "Carência de 12 contribuições, com as exceções da próxima seção.",
+          "Incapacidade total e permanente constatada pela perícia médica.",
+          "A doença não pode ser anterior à filiação ao INSS, a não ser que a incapacidade venha do agravamento dela."
+        ],
+        "see": "pericia-do-inss"
+      },
+      {
+        "heading": "Quando não é preciso cumprir carência",
+        "paragraphs": [
+          "A carência é dispensada em acidente de qualquer natureza, em doença profissional ou do trabalho e quando a pessoa, depois de se filiar ao INSS, é acometida por uma das doenças graves previstas em lei:"
+        ],
+        "bullets": [
+          "Neoplasia maligna (câncer).",
+          "Cardiopatia grave e nefropatia grave.",
+          "Doença de Parkinson, esclerose múltipla e paralisia irreversível e incapacitante.",
+          "Cegueira e alienação mental.",
+          "Tuberculose ativa, hanseníase e AIDS.",
+          "Hepatopatia grave, espondiloartrose anquilosante, doença de Paget em estado avançado e contaminação por radiação."
+        ]
+      },
+      {
+        "heading": "Como é calculado o valor",
+        "paragraphs": [
+          "Desde a Reforma, o valor depende da causa da incapacidade. Em todos os casos, a base é a média de todos os salários de contribuição desde julho de 1994."
+        ],
+        "table": {
+          "caption": "Valor da aposentadoria por incapacidade permanente",
+          "head": [
+            "Situação",
+            "Valor"
+          ],
+          "rows": [
+            [
+              "Doença ou acidente sem relação com o trabalho",
+              "60% da média + 2% por ano acima de 20 anos de contribuição (15 anos para mulheres)"
+            ],
+            [
+              "Acidente de trabalho, doença profissional ou do trabalho",
+              "100% da média"
+            ],
+            [
+              "Necessidade de ajuda permanente de outra pessoa",
+              "Acréscimo de 25%, mesmo que ultrapasse o teto"
+            ]
+          ]
+        },
+        "note": "Exemplo: um homem com 18 anos de contribuição, incapacitado por doença sem relação com o trabalho, recebe 60% da média. Se a causa fosse um acidente de trabalho, receberia 100%."
+      },
+      {
+        "heading": "Revisões e retorno ao trabalho",
+        "paragraphs": [
+          "O INSS pode chamar o aposentado para perícias de revisão. Ficam dispensados, em regra, quem tem 60 anos ou mais e quem tem 55 anos ou mais e recebe o benefício, somado ao auxílio que o antecedeu, há pelo menos 15 anos.",
+          "Quem volta a trabalhar por conta própria tem a aposentadoria cancelada a partir do retorno. Se a perícia concluir que a capacidade voltou, a lei prevê, em alguns casos, um período de transição com pagamento reduzido antes do fim do benefício."
+        ]
+      },
+      {
+        "heading": "Como pedir",
+        "paragraphs": [
+          "O pedido é o mesmo dos benefícios por incapacidade; é a perícia que define se a incapacidade é temporária ou permanente."
+        ],
+        "steps": [
+          "Reúna laudos que descrevam a doença, o tratamento, as limitações e o prognóstico.",
+          "Peça o benefício por incapacidade pelo Meu INSS ou pelo 135 e agende a perícia.",
+          "Na perícia, explique por que você não consegue exercer nenhuma atividade, não só a sua.",
+          "Se o INSS conceder apenas o benefício temporário, acompanhe as prorrogações e leve sempre laudos atualizados.",
+          "Se a aposentadoria for negada, avalie o recurso ou a ação judicial."
+        ],
+        "see": "inss-negou-beneficio-recurso"
+      }
+    ],
+    "conclusion": "A aposentadoria por incapacidade permanente exige incapacidade total e definitiva, qualidade de segurado e, em regra, 12 contribuições. Depois da Reforma, o valor parte de 60% da média — ou 100% em acidente de trabalho — e pode ter acréscimo de 25%. Documentos médicos completos são a base do pedido.",
+    "questions": [
+      {
+        "question": "Aposentado por incapacidade permanente pode trabalhar?",
+        "answer": "Não. A volta voluntária ao trabalho cancela a aposentadoria a partir do retorno. Quem quiser voltar deve comunicar o INSS."
+      },
+      {
+        "question": "O adicional de 25% vale para outras aposentadorias?",
+        "answer": "Não. O Supremo Tribunal Federal decidiu que o acréscimo de 25% é exclusivo da aposentadoria por incapacidade permanente."
+      },
+      {
+        "question": "Quem tem câncer tem direito automático?",
+        "answer": "Não automático. O câncer dispensa a carência, mas o direito depende de a perícia constatar incapacidade total e permanente. Durante o tratamento, o caminho costuma ser o benefício temporário."
+      },
+      {
+        "question": "A aposentadoria por incapacidade permanente tem 13º?",
+        "answer": "Sim. Como toda aposentadoria do INSS, ela paga o abono anual, conhecido como 13º salário."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lei 8.213/1991, arts. 42 a 47, 101 e 151",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+      },
+      {
+        "label": "Emenda Constitucional 103/2019, art. 26",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm"
+      },
+      {
+        "label": "Meu INSS: benefício por incapacidade",
+        "url": "https://meu.inss.gov.br/"
+      }
+    ],
+    "related": [
+      "pericia-do-inss",
+      "auxilio-acidente",
+      "aposentadoria-pessoa-com-deficiencia"
+    ]
+  },
+  {
+    "slug": "auxilio-acidente",
+    "category": "Incapacidade e acidente",
+    "title": "Auxílio-acidente: quem tem direito, valor de 50% e como pedir",
+    "seoTitle": "Auxílio-acidente: quem tem direito e valor",
+    "summary": "Ficou com sequela de acidente que reduz sua capacidade de trabalho? Veja quem tem direito ao auxílio-acidente, o valor, quando começa e como pedir ao INSS.",
+    "keywords": [
+      "auxílio-acidente",
+      "sequela de acidente",
+      "50% do salário de benefício",
+      "auxílio-acidente INSS",
+      "acidente de trabalho"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "O auxílio-acidente é uma indenização mensal de 50% do salário de benefício para quem ficou com sequela de acidente que reduz a capacidade para o trabalho habitual. Não exige carência, pode ser recebido junto com o salário e é pago até a aposentadoria. Têm direito empregados, empregados domésticos, trabalhadores avulsos e segurados especiais.",
+    "introduction": [
+      "Um acidente pode deixar uma sequela que não impede o trabalho, mas o torna mais difícil: um dedo que não dobra, perda de força na mão, dor no joelho ao ficar em pé. Para essas situações existe o auxílio-acidente.",
+      "É um benefício pouco conhecido, porque não substitui o salário: ele indeniza a perda de capacidade. Este guia explica quem tem direito, como o valor é calculado e como pedir."
+    ],
+    "sections": [
+      {
+        "heading": "Quem tem direito",
+        "paragraphs": [
+          "Podem receber o auxílio-acidente o empregado com carteira assinada, o empregado doméstico, o trabalhador avulso e o segurado especial rural. O contribuinte individual (autônomo) e o facultativo não têm direito a esse benefício."
+        ],
+        "bullets": [
+          "Ter qualidade de segurado na data do acidente.",
+          "Ter sofrido acidente de qualquer natureza — no trabalho ou fora dele — ou doença ocupacional.",
+          "Ficar com sequela permanente, já consolidada, que reduza a capacidade para o trabalho que exercia."
+        ],
+        "note": "Não há carência: o benefício é devido mesmo para quem contribuiu por pouco tempo."
+      },
+      {
+        "heading": "O que conta como sequela",
+        "paragraphs": [
+          "A sequela precisa reduzir a capacidade para o trabalho habitual, sem impedi-lo totalmente. Exemplos comuns são perda de movimento de dedos ou articulações, encurtamento de membro, perda parcial de força e limitações que exigem mais esforço para a mesma tarefa.",
+          "O Superior Tribunal de Justiça entende que o grau da redução não importa: mesmo uma redução leve, se comprovada, pode dar direito ao benefício."
+        ]
+      },
+      {
+        "heading": "Valor e cálculo",
+        "paragraphs": [
+          "O auxílio-acidente corresponde a 50% do salário de benefício, calculado a partir da média dos salários de contribuição. Como é uma indenização e não substitui o salário, o valor pode ficar abaixo do salário mínimo.",
+          "A forma de calcular o salário de benefício mudou depois da Reforma e ainda gera discussão. Por isso, vale conferir na carta de concessão qual base o INSS usou."
+        ]
+      },
+      {
+        "heading": "Quando começa e quando termina",
+        "paragraphs": [
+          "O benefício começa no dia seguinte ao fim do auxílio por incapacidade temporária, quando houver. Ele continua sendo pago mesmo que você volte a trabalhar, mude de emprego ou seja demitido.",
+          "O pagamento termina com a aposentadoria ou com o falecimento. Desde 1997, o auxílio-acidente não pode ser acumulado com nenhuma aposentadoria."
+        ]
+      },
+      {
+        "heading": "O que acumula com o auxílio-acidente",
+        "paragraphs": [
+          "A lei diz que receber salário ou outro benefício, com exceção de aposentadoria, não interrompe o auxílio-acidente. Por isso, ele convive com o emprego, com um novo afastamento por outra doença e com o salário-maternidade, por exemplo.",
+          "Quando chega a aposentadoria, o auxílio-acidente acaba, mas não some da conta: o valor mensal dele entra nos salários de contribuição usados no cálculo da aposentadoria, o que ajuda a compor a média."
+        ],
+        "table": {
+          "caption": "Auxílio-acidente e outras rendas",
+          "head": [
+            "Situação",
+            "Pode receber junto?"
+          ],
+          "rows": [
+            [
+              "Salário de emprego",
+              "Sim"
+            ],
+            [
+              "Auxílio por incapacidade temporária por outro motivo",
+              "Sim"
+            ],
+            [
+              "Salário-maternidade",
+              "Sim"
+            ],
+            [
+              "Qualquer aposentadoria",
+              "Não: o auxílio-acidente termina"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Como pedir",
+        "paragraphs": [
+          "Muitas vezes o INSS já deveria analisar a sequela na alta do benefício temporário — mas nem sempre isso acontece, e vale conferir."
+        ],
+        "steps": [
+          "Reúna laudos que descrevam a sequela e a limitação funcional, não só o diagnóstico.",
+          "Separe os documentos do acidente: a CAT, no acidente de trabalho, o boletim de ocorrência ou o registro de atendimento médico.",
+          "Se você recebeu auxílio por incapacidade temporária, verifique se o INSS analisou a sequela na alta.",
+          "Se não analisou, peça o auxílio-acidente pelo Meu INSS ou pelo 135 e compareça à perícia.",
+          "Em caso de negativa, recorra em 30 dias ou leve o caso à Justiça."
+        ],
+        "see": "pericia-do-inss"
+      },
+      {
+        "heading": "Há prazo para pedir?",
+        "paragraphs": [
+          "Não há prazo para pedir o benefício, mas as parcelas atrasadas prescrevem em cinco anos. Quem demora a pedir perde os valores mais antigos — por isso, vale agir assim que a sequela estiver definida."
+        ],
+        "see": "inss-negou-beneficio-recurso"
+      }
+    ],
+    "conclusion": "O auxílio-acidente indeniza quem ficou com sequela que reduz a capacidade de trabalho: 50% do salário de benefício, sem carência, acumulável com o salário e pago até a aposentadoria. Empregados, domésticos, avulsos e segurados especiais têm direito. Laudos que descrevam a limitação são o centro do pedido.",
+    "questions": [
+      {
+        "question": "Acidente fora do trabalho dá direito ao auxílio-acidente?",
+        "answer": "Sim. Desde 1995, a lei fala em acidente de qualquer natureza. Um acidente de moto no fim de semana ou uma queda em casa podem dar direito, se deixarem sequela que reduza a capacidade de trabalho."
+      },
+      {
+        "question": "Autônomo tem direito ao auxílio-acidente?",
+        "answer": "Não. O contribuinte individual e o facultativo estão fora da lista de quem pode receber esse benefício."
+      },
+      {
+        "question": "Fui demitido. Perco o auxílio-acidente?",
+        "answer": "Não. O benefício não depende do emprego: continua sendo pago até a aposentadoria."
+      },
+      {
+        "question": "Perda auditiva dá direito ao auxílio-acidente?",
+        "answer": "Pode dar. Para a perda auditiva, o regulamento exige que se comprove a relação com o trabalho e a redução da capacidade para a atividade habitual. O grau da perda, sozinho, não exclui o direito, segundo o Superior Tribunal de Justiça."
+      },
+      {
+        "question": "O auxílio-acidente entra no cálculo da aposentadoria?",
+        "answer": "Sim. A lei manda somar o valor mensal do auxílio-acidente aos salários de contribuição no cálculo de qualquer aposentadoria. Ao se aposentar, a pessoa deixa de receber o auxílio, mas ele ajuda a compor a média."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lei 8.213/1991, arts. 18, § 1º, 26, 31, 86 e 103",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+      },
+      {
+        "label": "Decreto 3.048/1999, art. 104",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
+      },
+      {
+        "label": "Meu INSS: pedido de auxílio-acidente",
+        "url": "https://meu.inss.gov.br/"
+      }
+    ],
+    "related": [
+      "pericia-do-inss",
+      "aposentadoria-por-incapacidade-permanente",
+      "limbo-previdenciario"
+    ]
+  },
+  {
+    "slug": "limbo-previdenciario",
+    "category": "Incapacidade e acidente",
+    "title": "Limbo previdenciário: quando o INSS dá alta e a empresa não aceita a volta",
+    "seoTitle": "Limbo previdenciário: o que é e o que fazer",
+    "summary": "O INSS considerou você apto, mas a empresa não libera o retorno? Entenda o limbo previdenciário, quem paga o salário nesse período e os passos para sair dele.",
+    "keywords": [
+      "limbo previdenciário",
+      "alta do INSS",
+      "empresa não aceita retorno",
+      "exame de retorno ao trabalho",
+      "salário no limbo"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "O limbo previdenciário acontece quando o INSS encerra o benefício por considerar o trabalhador apto, mas a empresa não o aceita de volta por entender que ele continua incapaz. Ele fica sem salário e sem benefício. A Justiça do Trabalho costuma responsabilizar a empresa pelos salários do período, e o trabalhador precisa se apresentar para trabalhar e contestar a alta no INSS.",
+    "introduction": [
+      "Poucas situações deixam o trabalhador tão desamparado: o INSS diz que ele pode trabalhar, o médico da empresa diz que não pode, e o salário não vem de lugar nenhum.",
+      "O limbo tem saída, mas exige agir rápido e deixar tudo registrado. Este guia explica como ele acontece, quem responde pelo salário e o que fazer em cada frente."
+    ],
+    "sections": [
+      {
+        "heading": "Como o limbo acontece",
+        "paragraphs": [
+          "Durante o afastamento pelo INSS, o contrato de trabalho fica suspenso. Quando o benefício termina, a suspensão acaba e o trabalhador deve voltar. Depois de afastamento de 30 dias ou mais por doença ou acidente, ele passa pelo exame de retorno ao trabalho antes de reassumir a função.",
+          "O limbo começa quando esse exame conclui que ele está inapto, mesmo com a alta do INSS, e a empresa o impede de voltar — mas também não paga o salário."
+        ]
+      },
+      {
+        "heading": "Quem paga o salário no limbo",
+        "paragraphs": [
+          "Com a alta do INSS, o contrato volta a produzir efeitos. Por isso, a Justiça do Trabalho tem entendido, de forma reiterada, que a empresa que impede o retorno deve pagar os salários do período, já que o trabalhador está à disposição.",
+          "A empresa pode — e, quando for o caso, deve — oferecer uma função compatível com as limitações, em vez de simplesmente recusar o retorno.",
+          "Do lado do trabalhador, vale reunir provas de que ele está à disposição: mensagens pedindo o retorno, registro de presença na portaria e e-mails ao setor de recursos humanos."
+        ]
+      },
+      {
+        "heading": "O que fazer, passo a passo",
+        "paragraphs": [
+          "O trabalhador precisa agir em duas frentes ao mesmo tempo: com a empresa e com o INSS."
+        ],
+        "steps": [
+          "No dia útil seguinte à alta, apresente-se à empresa e registre isso por escrito, com e-mail, protocolo ou telegrama.",
+          "Faça o exame de retorno e peça o atestado de saúde ocupacional (ASO) por escrito.",
+          "Se for considerado inapto, peça formalmente a readaptação para uma função compatível.",
+          "No INSS, conteste a alta: peça a prorrogação, se ainda estiver no prazo, ou apresente recurso em 30 dias, com laudos atualizados.",
+          "Guarde todos os documentos: a comunicação da alta, o ASO, os laudos e as conversas com a empresa.",
+          "Se o impasse continuar, avalie a ação trabalhista para cobrar os salários e a ação previdenciária para restabelecer o benefício."
+        ],
+        "see": "inss-negou-beneficio-recurso"
+      },
+      {
+        "heading": "Cuidado para não caracterizar abandono de emprego",
+        "paragraphs": [
+          "O Tribunal Superior do Trabalho presume abandono de emprego quando o trabalhador não volta ao serviço nem justifica a ausência em até 30 dias depois do fim do benefício. Por isso, apresentar-se à empresa e deixar registro é essencial, mesmo que ela não o aceite de volta."
+        ]
+      },
+      {
+        "heading": "Quando o afastamento foi por acidente de trabalho",
+        "paragraphs": [
+          "Se o benefício foi acidentário — por acidente de trabalho ou doença ocupacional —, o trabalhador tem estabilidade de 12 meses no emprego depois do fim do benefício. Durante o afastamento acidentário, a empresa também deve continuar depositando o FGTS.",
+          "Às vezes, o INSS reconhece a relação entre a doença e o trabalho de forma automática, pelo nexo técnico epidemiológico (NTEP), que cruza o tipo de doença com a atividade da empresa. Vale conferir na carta do benefício se ele foi concedido como acidentário."
+        ],
+        "see": "auxilio-acidente"
+      },
+      {
+        "heading": "Recorrer no INSS ou ir à Justiça",
+        "paragraphs": [
+          "No INSS, o recurso ao Conselho de Recursos da Previdência Social deve ser apresentado em até 30 dias. Na Justiça Federal, é possível pedir o restabelecimento do benefício, com perícia feita por médico nomeado pelo juiz.",
+          "As duas frentes, trabalhista e previdenciária, podem correr ao mesmo tempo, e uma ajuda a definir a outra: se a Justiça reconhecer a incapacidade, o INSS volta a pagar; se reconhecer a capacidade, reforça a cobrança dos salários."
+        ],
+        "see": "pericia-do-inss"
+      }
+    ],
+    "conclusion": "No limbo previdenciário, o trabalhador fica entre a alta do INSS e a recusa da empresa. Apresente-se para trabalhar e registre isso, peça a readaptação, conteste a alta no prazo de 30 dias e guarde todos os documentos. A Justiça do Trabalho costuma atribuir à empresa os salários do período.",
+    "questions": [
+      {
+        "question": "A empresa pode me demitir durante o limbo?",
+        "answer": "A dispensa sem justa causa é possível em muitos casos, mas não se o benefício foi acidentário e você está na estabilidade de 12 meses. A dispensa de trabalhador doente também pode ser discutida como discriminatória, conforme o caso."
+      },
+      {
+        "question": "Quanto tempo o limbo pode durar?",
+        "answer": "Não há prazo definido: ele dura até o INSS voltar a pagar o benefício ou a empresa aceitar o retorno. Por isso, agir logo nas duas frentes é o que encurta o período sem renda."
+      },
+      {
+        "question": "E se o exame de retorno disser que estou apto?",
+        "answer": "Então não há limbo: você volta ao trabalho e ao salário normalmente. O limbo só existe quando o INSS e a empresa discordam sobre a sua capacidade."
+      },
+      {
+        "question": "O médico da empresa pode contrariar o INSS?",
+        "answer": "Ele dá a sua avaliação no exame de retorno, mas a decisão do INSS sobre o benefício só muda por recurso ou pela Justiça. É justamente essa discordância entre os dois que cria o limbo."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lei 8.213/1991, arts. 60 e 118",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+      },
+      {
+        "label": "CLT, art. 476",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm"
+      },
+      {
+        "label": "Súmulas do TST, entre elas a Súmula 32 (abandono de emprego)",
+        "url": "https://www.tst.jus.br/sumulas"
+      }
+    ],
+    "related": [
+      "pericia-do-inss",
+      "inss-negou-beneficio-recurso",
+      "auxilio-acidente"
+    ]
+  },
+  {
+    "slug": "inss-negou-beneficio-recurso",
+    "category": "Pedidos e recursos",
+    "title": "INSS negou o benefício: como fazer o recurso em 30 dias, passo a passo",
+    "seoTitle": "INSS negou o benefício: como recorrer",
+    "summary": "Entenda a comunicação de indeferimento, o prazo de 30 dias para recorrer ao CRPS, quando vale fazer novo pedido e quando a Justiça Federal é o caminho.",
+    "keywords": [
+      "INSS negou",
+      "recurso ao INSS",
+      "indeferimento do INSS",
+      "CRPS",
+      "prazo de 30 dias"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "Se o INSS negou o benefício, você tem 30 dias, contados da ciência da decisão, para apresentar recurso ao Conselho de Recursos da Previdência Social (CRPS) pelo Meu INSS. Antes, leia o motivo da negativa na comunicação de decisão: é ele que diz qual requisito ou prova faltou. Também é possível fazer novo pedido ou entrar com ação na Justiça Federal.",
+    "introduction": [
+      "Receber uma negativa do INSS não encerra o assunto. Muitos indeferimentos acontecem por documento faltando, dado errado no CNIS ou perícia desfavorável — e tudo isso pode ser discutido.",
+      "O que não pode é perder o prazo. Este guia explica como ler a decisão, como fazer o recurso e quando outro caminho faz mais sentido."
+    ],
+    "sections": [
+      {
+        "heading": "Leia a comunicação de decisão antes de tudo",
+        "paragraphs": [
+          "No Meu INSS, abra “Consultar pedidos”, escolha o requerimento e baixe a comunicação de decisão. Ela informa o motivo do indeferimento, e o recurso precisa responder a esse motivo.",
+          "Se a decisão não estiver clara, peça pelo Meu INSS a cópia do processo administrativo: ela mostra os documentos, os cálculos e os pareceres que levaram à negativa."
+        ],
+        "bullets": [
+          "Falta de carência ou de tempo de contribuição.",
+          "Perda da qualidade de segurado.",
+          "Atividade rural, atividade especial ou vínculo não comprovados.",
+          "Perícia médica sem constatação de incapacidade.",
+          "Exigência não cumprida no prazo."
+        ]
+      },
+      {
+        "heading": "Como fazer o recurso, passo a passo",
+        "paragraphs": [
+          "Ao receber o recurso, o próprio INSS pode rever a decisão. Se mantiver a negativa, o processo segue para uma Junta de Recursos do CRPS. Da decisão da Junta, em alguns casos, cabe novo recurso às Câmaras de Julgamento, também em 30 dias."
+        ],
+        "steps": [
+          "Entre no Meu INSS e procure pelo serviço de recurso na busca de serviços.",
+          "Selecione o pedido que foi negado.",
+          "Explique, de forma objetiva, por que a decisão está errada, respondendo ao motivo da negativa.",
+          "Anexe os documentos que comprovam o que você está dizendo, inclusive documentos novos.",
+          "Se for o caso, peça a oitiva de testemunhas (justificação administrativa) ou uma nova avaliação médica.",
+          "Guarde o protocolo e acompanhe o andamento pelo Meu INSS."
+        ]
+      },
+      {
+        "heading": "Recurso, novo pedido ou Justiça: como escolher",
+        "paragraphs": [
+          "Os três caminhos não se excluem por completo, mas cada um serve melhor a uma situação."
+        ],
+        "table": {
+          "caption": "Caminhos depois de uma negativa do INSS",
+          "head": [
+            "Caminho",
+            "Quando faz sentido",
+            "Atenção"
+          ],
+          "rows": [
+            [
+              "Recurso ao CRPS",
+              "A decisão errou com os documentos que já estavam no processo, ou há documento novo que completa a prova",
+              "Prazo de 30 dias; o julgamento pode levar meses"
+            ],
+            [
+              "Novo pedido",
+              "Surgiu fato novo: completou a idade ou a carência, a doença piorou, há laudo novo",
+              "O benefício passa a contar da data do novo pedido"
+            ],
+            [
+              "Ação na Justiça Federal",
+              "Depois da negativa, sem precisar esperar o fim do recurso",
+              "Juizado Especial Federal para causas de até 60 salários mínimos"
+            ]
+          ]
+        },
+        "note": "Para ir à Justiça, é preciso ter feito antes o pedido ao INSS, conforme decidiu o Supremo Tribunal Federal. Não é necessário, porém, esgotar os recursos administrativos."
+      },
+      {
+        "heading": "Como escrever um bom recurso",
+        "paragraphs": [
+          "O recurso é lido por quem não conhece o seu caso. Quanto mais fácil for encontrar a resposta ao motivo da negativa, melhor."
+        ],
+        "bullets": [
+          "Responda ao motivo da negativa, ponto por ponto.",
+          "Indique os períodos com datas exatas e o documento que prova cada um.",
+          "Use linguagem simples; não é preciso citar leis para ser ouvido.",
+          "Junte laudos atualizados quando a discussão for médica.",
+          "Seja breve: uma página bem organizada vale mais que dez confusas."
+        ]
+      },
+      {
+        "heading": "Prazos que você precisa conhecer",
+        "paragraphs": [
+          "Os prazos de recurso contam a partir da ciência da decisão, em geral a data em que ela fica disponível no Meu INSS ou chega pelos Correios."
+        ],
+        "table": {
+          "caption": "Prazos depois da decisão do INSS",
+          "head": [
+            "Prazo",
+            "Para quê"
+          ],
+          "rows": [
+            [
+              "30 dias",
+              "Recorrer à Junta de Recursos e às Câmaras de Julgamento"
+            ],
+            [
+              "10 anos",
+              "Pedir a revisão de um benefício já concedido"
+            ],
+            [
+              "5 anos",
+              "Cobrar parcelas atrasadas de benefícios"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Depois da decisão do recurso",
+        "paragraphs": [
+          "Se o recurso for aceito, o INSS implanta o benefício e paga os atrasados desde a data do pedido original, quando os requisitos já estavam cumpridos. Se for negado, ainda há a ação na Justiça Federal.",
+          "Nos Juizados Especiais Federais, a ação pode ser proposta sem advogado na primeira instância, mas a orientação técnica costuma fazer diferença na escolha das provas."
+        ],
+        "see": "documentos-para-aposentadoria"
+      }
+    ],
+    "conclusion": "Se o INSS negou o seu benefício, comece pela comunicação de decisão e conte 30 dias para o recurso. Responda ao motivo da negativa com documentos, avalie se um novo pedido ou a Justiça Federal é mais adequado e acompanhe tudo pelo Meu INSS.",
+    "questions": [
+      {
+        "question": "Perdi o prazo de 30 dias. E agora?",
+        "answer": "O recurso fora do prazo costuma não ser analisado. Ainda é possível fazer um novo pedido ao INSS ou entrar com ação na Justiça Federal, conforme o caso."
+      },
+      {
+        "question": "O recurso tem custo?",
+        "answer": "Não. O recurso administrativo ao INSS não tem taxa e pode ser apresentado pelo próprio segurado."
+      },
+      {
+        "question": "Quanto tempo o recurso demora?",
+        "answer": "Não há prazo fixo, e a fila varia. Enquanto aguarda, acompanhe o processo no Meu INSS e responda às exigências que aparecerem."
+      },
+      {
+        "question": "Preciso de advogado para recorrer?",
+        "answer": "Não é obrigatório, nem no INSS nem no Juizado Especial Federal em primeira instância. Recursos bem fundamentados, com as provas certas, costumam ter análise mais completa."
+      },
+      {
+        "question": "Recurso e ação judicial podem andar juntos?",
+        "answer": "Sobre o mesmo pedido, não. Entrar com ação judicial importa desistência do recurso administrativo, porque a Justiça passa a decidir o assunto."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Decreto 3.048/1999, arts. 303 a 305 (recursos)",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
+      },
+      {
+        "label": "Lei 8.213/1991, arts. 103 e 126",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+      },
+      {
+        "label": "Lei 10.259/2001 (Juizados Especiais Federais)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10259.htm"
+      },
+      {
+        "label": "Meu INSS: consulta de pedidos e recurso",
+        "url": "https://meu.inss.gov.br/"
+      }
+    ],
+    "related": [
+      "pericia-do-inss",
+      "documentos-para-aposentadoria",
+      "cnis-extrato-previdenciario"
+    ]
+  },
+  {
+    "slug": "documentos-para-aposentadoria",
+    "category": "Pedidos e recursos",
+    "title": "Documentos para aposentadoria: a lista completa por tipo de benefício",
+    "seoTitle": "Documentos para aposentadoria: checklist",
+    "summary": "Checklist dos documentos que o INSS costuma pedir em cada aposentadoria: por idade, transição, especial, rural, professor, deficiência e incapacidade.",
+    "keywords": [
+      "documentos para aposentadoria",
+      "lista de documentos do INSS",
+      "checklist da aposentadoria",
+      "documentos no Meu INSS",
+      "documentos da aposentadoria especial"
+    ],
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "answer": "Os documentos para aposentadoria começam pelo básico: documento com foto e CPF, todas as carteiras de trabalho, carnês ou guias de contribuição e o CNIS atualizado. Depois, entra o que prova a sua situação: PPP e laudos na especial, documentos do campo na rural, declaração da escola para professor e laudos médicos para deficiência ou incapacidade.",
+    "introduction": [
+      "Pedido de aposentadoria com documento faltando vira exigência, atraso ou negativa. E muitos documentos são difíceis de conseguir de última hora, como o PPP de uma empresa que fechou ou a declaração de uma escola antiga.",
+      "Use esta lista como roteiro: comece pelos documentos básicos e depois separe os específicos do seu tipo de aposentadoria."
+    ],
+    "sections": [
+      {
+        "heading": "Documentos básicos para qualquer aposentadoria",
+        "paragraphs": [
+          "Não é preciso autenticar cópias em cartório: a lei dispensa a autenticação perante órgãos públicos. Pelo Meu INSS, os documentos são enviados digitalizados."
+        ],
+        "bullets": [
+          "Documento oficial com foto e CPF.",
+          "Todas as carteiras de trabalho, inclusive as antigas e as de papel.",
+          "Extrato do CNIS atualizado, baixado no Meu INSS.",
+          "Carnês, guias (GPS) e DAS de períodos pagos por conta própria.",
+          "Certidão de casamento, de divórcio ou de nascimento, se o nome mudou.",
+          "Procuração e documentos do procurador, se outra pessoa for fazer o pedido."
+        ]
+      },
+      {
+        "heading": "Para completar ou corrigir o tempo de contribuição",
+        "paragraphs": [
+          "Estes documentos entram quando o CNIS não mostra tudo o que você trabalhou ou contribuiu."
+        ],
+        "bullets": [
+          "Contracheques, termos de rescisão e extratos do FGTS de períodos com dado faltando ou errado.",
+          "Ficha de registro de empregado ou declaração da empresa.",
+          "Recibos, contratos ou declarações de quem contratou você como autônomo.",
+          "Certidão de Tempo de Contribuição (CTC) de períodos em regime próprio de servidor público.",
+          "Cópia integral de ação trabalhista que tenha reconhecido vínculo ou salários.",
+          "Certificado ou certidão de tempo de serviço militar, se houver."
+        ],
+        "see": "cnis-extrato-previdenciario"
+      },
+      {
+        "heading": "Aposentadoria especial",
+        "paragraphs": [
+          "O que prova a atividade especial são os documentos sobre o ambiente de trabalho, período por período."
+        ],
+        "bullets": [
+          "PPP de cada empresa em que houve exposição a agentes nocivos.",
+          "LTCAT ou outros laudos técnicos do ambiente de trabalho.",
+          "Carteira de trabalho com a função exercida em cada período.",
+          "Contracheques com adicional de insalubridade ou periculosidade, como reforço."
+        ],
+        "see": "aposentadoria-especial-ppp"
+      },
+      {
+        "heading": "Aposentadoria rural",
+        "paragraphs": [
+          "Na rural, os documentos precisam ser da época do trabalho e ligar você, ou a sua família, ao campo."
+        ],
+        "bullets": [
+          "Autodeclaração do segurado especial.",
+          "Contratos de arrendamento, parceria ou comodato.",
+          "Bloco de notas do produtor e notas de venda da produção.",
+          "DAP ou CAF, ITR, CCIR ou documentos do Incra.",
+          "Certidões que indiquem a profissão de lavrador ou agricultor."
+        ],
+        "see": "aposentadoria-rural"
+      },
+      {
+        "heading": "Aposentadoria do professor",
+        "paragraphs": [
+          "O que importa é provar que o tempo foi de magistério na educação básica."
+        ],
+        "bullets": [
+          "Declaração da escola com período, nível de ensino e funções.",
+          "Portarias de designação para direção, coordenação ou assessoramento pedagógico.",
+          "CTC, se houve tempo em rede pública com regime próprio."
+        ],
+        "see": "aposentadoria-do-professor"
+      },
+      {
+        "heading": "Pessoa com deficiência e benefícios por incapacidade",
+        "paragraphs": [
+          "Aqui, os documentos médicos fazem a maior diferença — e devem descrever limitações, não só diagnósticos."
+        ],
+        "bullets": [
+          "Laudos com diagnóstico, CID, data de início, tratamento e limitações funcionais.",
+          "Exames, receitas e relatórios de terapias.",
+          "Comunicação de Acidente de Trabalho (CAT) ou boletim de ocorrência, em caso de acidente.",
+          "Documentos que mostrem adaptações no trabalho ou na escola, no caso da pessoa com deficiência."
+        ],
+        "see": "aposentadoria-pessoa-com-deficiencia"
+      },
+      {
+        "heading": "Trabalhou no exterior?",
+        "paragraphs": [
+          "O Brasil tem acordos internacionais de previdência com vários países, como Portugal, Espanha, Itália, Japão e Estados Unidos. Com eles, o tempo trabalhado lá pode ser somado ao do INSS para cumprir os requisitos, e cada país paga a parte proporcional ao tempo de contribuição feito nele.",
+          "Para usar o acordo, junte os comprovantes do trabalho e das contribuições no exterior. O INSS faz a troca de informações com o órgão do outro país, o que costuma levar mais tempo — por isso, vale começar cedo."
+        ]
+      },
+      {
+        "heading": "Como enviar pelo Meu INSS sem dor de cabeça",
+        "paragraphs": [
+          "Arquivos ilegíveis ou desorganizados geram exigências e atrasam a análise."
+        ],
+        "steps": [
+          "Digitalize em PDF, com boa luz e sem cortes.",
+          "Faça um arquivo por documento e dê nomes claros, como “CTPS-1-1998-2004.pdf”.",
+          "Organize os arquivos em ordem cronológica.",
+          "Confira se cada página está legível antes de enviar.",
+          "Guarde o número do protocolo e acompanhe as exigências."
+        ]
+      }
+    ],
+    "conclusion": "Os documentos para aposentadoria se dividem em dois grupos: os básicos, que servem para qualquer pedido, e os que provam a sua situação específica. Separe tudo antes de pedir, confira o CNIS e envie arquivos legíveis — isso evita exigências e acelera a análise.",
+    "questions": [
+      {
+        "question": "O INSS aceita cópia simples?",
+        "answer": "Sim. Os documentos são enviados digitalizados pelo Meu INSS, e a lei dispensa a autenticação em cartório. O INSS pode pedir os originais para conferência em alguma situação específica."
+      },
+      {
+        "question": "E se eu perdi a carteira de trabalho antiga?",
+        "answer": "O CNIS, o extrato do FGTS, a RAIS, a ficha de registro da empresa e outros documentos podem suprir a falta. Para períodos sem nenhum registro, entram documentos indiretos e testemunhas."
+      },
+      {
+        "question": "Preciso levar documentos a uma agência?",
+        "answer": "Na maioria dos casos, não: o pedido e o envio de documentos são feitos pelo Meu INSS ou pelo telefone 135. O comparecimento costuma ser exigido para perícia, avaliação social ou justificação administrativa."
+      },
+      {
+        "question": "Com quanto tempo de antecedência devo juntar os documentos?",
+        "answer": "O ideal é começar um ou dois anos antes de completar os requisitos. Documentos de empresas fechadas, PPPs e correções no CNIS costumam demorar, e esse prazo evita pedir a aposentadoria com o histórico incompleto."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lei 8.213/1991, art. 106",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+      },
+      {
+        "label": "Lei 13.726/2018 (dispensa de autenticação)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13726.htm"
+      },
+      {
+        "label": "Decreto 3.048/1999, art. 19",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
+      },
+      {
+        "label": "Meu INSS",
+        "url": "https://meu.inss.gov.br/"
+      }
+    ],
+    "related": [
+      "aposentadoria-por-idade",
+      "cnis-extrato-previdenciario",
+      "inss-negou-beneficio-recurso"
+    ]
+  }
+]

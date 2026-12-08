@@ -1,0 +1,40 @@
+AddType text/markdown .md
+DirectoryIndex index.html
+
+# Descoberta por agentes (.well-known): o catálogo de API não tem extensão e
+# precisa do tipo da RFC 9727; o catálogo ARD pede leitura de qualquer origem.
+<Files "api-catalog">
+  ForceType application/linkset+json
+</Files>
+<IfModule mod_headers.c>
+  <Files "ai-catalog.json">
+    Header set Access-Control-Allow-Origin "*"
+  </Files>
+</IfModule>
+# /blog é página (blog.html) e também pasta (blog/, com os guias). Sem isto, o
+# Apache acrescenta a barra antes da reescrita, e /blog ↔ /blog/ entra em loop.
+DirectorySlash Off
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^$ index.md [L,T=text/markdown]
+
+  # /blog/ → /blog: a página é blog.html, e o endereço canônico é sem barra.
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # /sobre → sobre.html. Testa se o .html existe, e não se o caminho é pasta:
+  # /blog é blog.html e também a pasta blog/, onde ficam os guias.
+  # O teste usa o caminho pedido inteiro ($1), não o REQUEST_FILENAME: este corta
+  # /sobre/__next._tree.txt em /sobre, acha sobre.html e reescreve em ciclo até
+  # dar 500 — o que acontecia nos pedidos que o Next faz ao mostrar um link.
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^(.+)$ $1.html [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Aspas simples por fora: o LiteSpeed da Hostinger não desfaz o \" e mandava a barra no cabeçalho.
+  Header always set Link '<https://taniameloadvogada.com.br/llms.txt>; rel="describedby"; type="text/plain", <https://taniameloadvogada.com.br/index.md>; rel="alternate"; type="text/markdown", </.well-known/api-catalog>; rel="api-catalog"'
+  Header always merge Vary Accept
+</IfModule>

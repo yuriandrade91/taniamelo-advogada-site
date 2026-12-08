@@ -1,0 +1,95 @@
+name: Publicar site
+
+on:
+  # O WordPress avisa aqui a cada guia publicado, alterado ou despublicado
+  # (mu-plugin `publicar-site.php`, no repositório do CMS).
+  repository_dispatch:
+    types: [publicar-blog]
+  # Mudança no código do site.
+  push:
+    branches: [main]
+  # Antes de entrar na main: roda tudo, menos o envio.
+  pull_request:
+  # Todo dia: o selo "Novo" vence e o "Mais lidos" muda sem ninguém publicar.
+  schedule:
+    - cron: "0 9 * * *" # 06:00 em Brasília
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Só listar o que seria enviado e apagado na Hostinger"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+# Nunca interromper um envio pela metade. Publicações que chegam durante um
+# envio esperam na fila, e a fila guarda só a mais nova: ela já leva as outras.
+concurrency:
+  group: publicar-site
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CMS_API_URL: ${{ vars.CMS_API_URL }}
+      # Vazio = a página do guia não conta leituras (ver README).
+      NEXT_PUBLIC_BLOG_VIEWS_URL: ${{ vars.BLOG_VIEWS_URL }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      - name: Baixar os guias do WordPress
+        run: |
+          # Sem isto o build usaria a última cópia versionada e publicaria
+          # conteúdo velho sem avisar.
+          test -n "$CMS_API_URL" || { echo "::error::Falta a variável CMS_API_URL (README)."; exit 1; }
+          pnpm cms:pull
+      # As regras do blog (título, resumo, fontes, promessa de resultado da
+      # OAB) valem sobre o que acabou de ser baixado: guia fora do padrão
+      # derruba aqui, e o site no ar continua o mesmo.
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm build:site-zip
+      - run: pnpm audit:site
+
+      # O que foi ao ar, para reenviar à mão pelo gerenciador de arquivos.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: out/tania-melo-site.zip
+          retention-days: 14
+
+      - name: Enviar para a Hostinger
+        if: github.event_name != 'pull_request'
+        env:
+          SFTP_HOST: ${{ vars.HOSTINGER_HOST }}
+          SFTP_USER: ${{ secrets.HOSTINGER_USER }}
+          SFTP_PASSWORD: ${{ secrets.HOSTINGER_PASSWORD }}
+          SFTP_PORT: ${{ vars.HOSTINGER_PORT || '65002' }}
+          REMOTE_DIR: ${{ vars.HOSTINGER_DIR || 'public_html' }}
+          KNOWN_HOSTS: ${{ vars.HOSTINGER_KNOWN_HOSTS }}
+          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: |
+          set -euo pipefail
+          sudo apt-get install -y lftp
+          # A chave do servidor vem de uma variável: sem ela o lftp recusa
+          # conectar, em vez de confiar em quem estiver no caminho.
+          mkdir -p ~/.ssh
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          unzip -q out/tania-melo-site.zip -d site
+          # `--delete` apaga do servidor o que não está no pacote: com o pacote
+          # vazio, apagaria o site todo.
+          test -s site/index.html && test -s site/blog.html
+          # `cms/` é o WordPress (subdomínio): o `--delete` não pode tocar nele.
+          # Ajuste ao nome da pasta do subdomínio na Hostinger.
+          lftp -u "$SFTP_USER,$SFTP_PASSWORD" -p "$SFTP_PORT" "sftp://$SFTP_HOST" \
+            -e "mirror --reverse --delete --verbose $DRY_RUN --exclude-glob cms/ site/ $REMOTE_DIR/; quit"

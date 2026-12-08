@@ -1,0 +1,48 @@
+# Tânia Melo Advocacia Previdenciária
+
+> Escritório de advocacia com atuação previdenciária. O site apresenta informações gerais sobre serviços, etapas de atendimento e dúvidas frequentes relacionadas ao INSS.
+
+## Páginas
+
+- [Página institucional](https://taniameloadvogada.com.br/)
+- [Sobre o escritório](https://taniameloadvogada.com.br/sobre)
+- [Áreas de atuação](https://taniameloadvogada.com.br/#atuacao)
+- [Contato](https://taniameloadvogada.com.br/contato)
+- [Aviso de privacidade](https://taniameloadvogada.com.br/privacidade)
+- [Termos de uso](https://taniameloadvogada.com.br/termos)
+
+## Blog: guias de direito previdenciário
+
+- [Todos os guias](https://taniameloadvogada.com.br/blog)
+- [Aposentadoria por idade: requisitos, valor e como pedir em 2026](https://taniameloadvogada.com.br/blog/aposentadoria-por-idade)
+- [Regras de transição da aposentadoria: tabela de 2026](https://taniameloadvogada.com.br/blog/regras-de-transicao-aposentadoria)
+- [Aposentadoria especial: PPP, agentes nocivos e regras depois da Reforma](https://taniameloadvogada.com.br/blog/aposentadoria-especial-ppp)
+- [Aposentadoria da pessoa com deficiência](https://taniameloadvogada.com.br/blog/aposentadoria-pessoa-com-deficiencia)
+- [Aposentadoria do professor](https://taniameloadvogada.com.br/blog/aposentadoria-do-professor)
+- [Aposentadoria rural](https://taniameloadvogada.com.br/blog/aposentadoria-rural)
+- [CNIS: como consultar e corrigir o extrato](https://taniameloadvogada.com.br/blog/cnis-extrato-previdenciario)
+- [MEI, autônomo e facultativo: 5%, 11% ou 20%](https://taniameloadvogada.com.br/blog/mei-autonomo-facultativo-contribuicao-inss)
+- [Dona de casa de baixa renda: contribuição de 5%](https://taniameloadvogada.com.br/blog/dona-de-casa-baixa-renda-inss)
+- [Ação trabalhista e INSS: vínculo reconhecido no CNIS](https://taniameloadvogada.com.br/blog/reclamatoria-trabalhista-cnis)
+- [Perícia do INSS](https://taniameloadvogada.com.br/blog/pericia-do-inss)
+- [Aposentadoria por incapacidade permanente](https://taniameloadvogada.com.br/blog/aposentadoria-por-incapacidade-permanente)
+- [Auxílio-acidente](https://taniameloadvogada.com.br/blog/auxilio-acidente)
+- [Limbo previdenciário](https://taniameloadvogada.com.br/blog/limbo-previdenciario)
+- [INSS negou o benefício: como recorrer](https://taniameloadvogada.com.br/blog/inss-negou-beneficio-recurso)
+- [Documentos para aposentadoria](https://taniameloadvogada.com.br/blog/documentos-para-aposentadoria)
+- [RSS do blog](https://taniameloadvogada.com.br/blog/feed.xml)
+
+## Contato
+
+- WhatsApp: https://wa.me/5521995275421
+
+## Para agentes
+
+- [Versão em Markdown](https://taniameloadvogada.com.br/index.md)
+- [Servidor MCP (Streamable HTTP, somente leitura)](https://taniameloadvogada.com.br/mcp.php)
+- [MCP Server Card](https://taniameloadvogada.com.br/.well-known/mcp/server-card.json)
+- [Serviços, dúvidas e contato em JSON](https://taniameloadvogada.com.br/informacoes-publicas.json)
+
+## Observação
+
+O conteúdo do site é informativo e não substitui a análise individual de documentos, do histórico contributivo ou das regras aplicáveis a cada caso.

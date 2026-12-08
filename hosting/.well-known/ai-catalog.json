@@ -1,0 +1,20 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Tânia Melo Advocacia Previdenciária",
+    "identifier": "https://taniameloadvogada.com.br"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:taniameloadvogada.com.br:server:informacoes-publicas",
+      "displayName": "Informações públicas do escritório (MCP)",
+      "type": "application/mcp-server-card+json",
+      "url": "https://taniameloadvogada.com.br/.well-known/mcp/server-card.json",
+      "representativeQueries": [
+        "quais serviços de direito previdenciário o escritório oferece",
+        "dúvidas frequentes sobre aposentadoria e benefícios do INSS",
+        "como falar com a advogada previdenciária pelo WhatsApp"
+      ]
+    }
+  ]
+}
