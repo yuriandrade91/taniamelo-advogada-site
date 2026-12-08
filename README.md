@@ -8,7 +8,7 @@ no `taniamelo-advocacia-frontend`.
 ## Como o conteúdo chega ao ar
 
 ```
-WordPress (cms.…)  ──aviso ao salvar──▶  GitHub Actions  ──FTPS──▶  Hostinger
+WordPress (blog.…) ──aviso ao salvar──▶  GitHub Actions  ──FTPS──▶  Hostinger
  a advogada escreve                       baixa os guias           site estático
                                           confere as regras
                                           gera e audita o site
@@ -76,7 +76,7 @@ confiar nele:
 
 1. Em *Actions → Publicar site → Run workflow*, marque **dry_run**. O log lista
    cada arquivo que subiria e cada um que seria removido, sem alterar nada.
-2. Confira a lista. O WordPress mora em `public_html/cms`
+2. Confira a lista. O WordPress (`blog.taniameloadvogada.com.br`) mora em `public_html/cms`
    (`/home/u535167970/domains/taniameloadvogada.com.br/public_html/cms`): nenhuma
    linha dele pode aparecer como removida — o `--exclude-glob cms/` o protege.
    Qualquer outra coisa que esteja em `public_html` e não faça parte do site
