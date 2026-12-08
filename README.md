@@ -41,16 +41,16 @@ Em *Settings → Secrets and variables → Actions*, ou pelo `gh`:
 
 | Nome | Tipo | Valor |
 | --- | --- | --- |
-| `CMS_API_URL` | variável | `https://cms.taniameloadvogada.com.br/wp-json/wp/v2` |
+| `CMS_API_URL` | variável | `https://blog.taniameloadvogada.com.br/wp-json/wp/v2` |
 | `HOSTINGER_HOST` | variável | servidor FTP, do hPanel (*Arquivos → Contas FTP*): `45.132.157.117` |
 | `HOSTINGER_USER` | **segredo** | usuário FTP (`u535167970`) |
 | `HOSTINGER_PASSWORD` | **segredo** | senha FTP (o hPanel não a mostra: redefina-a em *Contas FTP*) |
 | `HOSTINGER_PORT` | variável, opcional | padrão `21` |
 | `HOSTINGER_DIR` | variável, opcional | padrão `public_html` |
-| `BLOG_VIEWS_URL` | variável, opcional | `https://cms.taniameloadvogada.com.br/wp-json/blog/v1/leituras`; sem ela a página do guia não conta leituras e o "Mais lidos" fica vazio |
+| `BLOG_VIEWS_URL` | variável, opcional | `https://blog.taniameloadvogada.com.br/wp-json/blog/v1/leituras`; sem ela a página do guia não conta leituras e o "Mais lidos" fica vazio |
 
 ```sh
-gh variable set CMS_API_URL --body "https://cms.taniameloadvogada.com.br/wp-json/wp/v2"
+gh variable set CMS_API_URL --body "https://blog.taniameloadvogada.com.br/wp-json/wp/v2"
 gh variable set HOSTINGER_HOST --body "45.132.157.117"
 gh secret set HOSTINGER_USER
 gh secret set HOSTINGER_PASSWORD

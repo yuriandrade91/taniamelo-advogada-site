@@ -14,7 +14,7 @@ passo a passo, como ligá-lo ao site sem perder o padrão que o blog já tem
 conferidos por teste e por `pnpm audit:site`).
 
 **Recomendação:** WordPress *headless* num subdomínio da própria Hostinger
-(`cms.taniameloadvogada.com.br`). A advogada escreve no WordPress; o site lê os
+(`blog.taniameloadvogada.com.br`). A advogada escreve no WordPress; o site lê os
 artigos pela API REST do WordPress no build; ao clicar em "Publicar", o
 WordPress dispara o GitHub Actions, que gera o site, roda os testes e a
 auditoria e envia tudo para a Hostinger. O WordPress nunca aparece para o
@@ -233,7 +233,7 @@ de leituras (a variável no build e o endereço público do WordPress).
 
 ### Fase 1 — Instalar e proteger o WordPress (meio dia)
 
-1. No hPanel, criar o subdomínio `cms.taniameloadvogada.com.br` e instalar o
+1. No hPanel, criar o subdomínio `blog.taniameloadvogada.com.br` e instalar o
    WordPress nele pelo instalador automático, com SSL ativo.
    **Atenção à pasta:** anote onde o subdomínio fica (`public_html/cms` ou uma
    pasta própria). O envio automático do site (fase 4) não pode apagá-la. E,
@@ -252,8 +252,8 @@ de leituras (a variável no build e o endereço público do WordPress).
    **Autor** ou **Colaborador** (envia para revisão). Senhas fortes, 2FA para
    todos e atualizações automáticas ligadas.
 
-**Pronto quando:** `cms.taniameloadvogada.com.br` redireciona para o site e
-`https://cms.taniameloadvogada.com.br/wp-json/wp/v2/posts` responde JSON.
+**Pronto quando:** `blog.taniameloadvogada.com.br` redireciona para o site e
+`https://blog.taniameloadvogada.com.br/wp-json/wp/v2/posts` responde JSON.
 
 ### Fase 2 — Modelar o artigo (meio dia)
 
@@ -307,7 +307,7 @@ colunas.
    tipo e as categorias do blog, e os testes o importam por `@/`.
 
    ```js
-   // CMS_API_URL=https://cms.taniameloadvogada.com.br/wp-json/wp/v2
+   // CMS_API_URL=https://blog.taniameloadvogada.com.br/wp-json/wp/v2
    const response = await fetch(
      `${process.env.CMS_API_URL}/posts?per_page=100&orderby=date&order=asc&_embed=wp:term`,
    );
